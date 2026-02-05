@@ -1,0 +1,3394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Springboot Q&A</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container my-5">
+  <h2 class="mb-4">Questions and Answers about Spring Boot
+</h2>
+
+  <div class="accordion" id="djangoAccordion">
+
+    <!-- Q1 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseOne" aria-expanded="true">
+          What are the key features of Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+        <p>
+          The key features that make Spring Boot stand out include:
+        </p>
+        <ol>
+          <li><strong>Auto-Configuration:</strong> Automatically configures your Spring application based on the dependencies you have added (the "magic" of Spring Boot).</li>
+
+          <li><strong>Standalone:</strong> Applications can run independently without needing to be deployed to an external web server.</li>
+
+          <li><strong>Opinionated:</strong> It makes "opinions" about which packages and configurations to use, reducing the number of decisions developers need to make.</li>
+
+          <li><strong>Starters:</strong> Provides a set of convenient dependency descriptors (e.g., <code>spring-boot-starter-web</code>) to simplify build configurations.</li>
+
+          <li><strong>Actuator:</strong> Provides production-ready features like health checks, metrics, and auditing to monitor your app.</li>
+        </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo">
+          What are the advantages of using Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <ol>
+            <li><strong>Rapid Development:</strong> Drastically reduces the time spent on boilerplate code and configuration.</li>
+
+            <li><strong>Embedded Server:</strong> No need to install or configure Tomcat, Jetty, or Undertow separately.</li>
+
+            <li><strong>No XML Configuration:</strong> Eliminates the need for complex XML files; everything is handled via Java Annotations or properties.</li>
+
+            <li><strong>Microservices Ready:</strong> Its lightweight nature and standalone capabilities make it the go-to framework for microservices architecture.</li>
+
+            <li><strong>Easier Dependency Management:</strong> Using "Starters" prevents version conflicts between different libraries.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree">
+          How do you install and set up Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+            <p>
+               To start a Spring Boot project:
+            </p>
+            <ol>
+               <li><strong>Install Java:</strong> Ensure JDK 17 or later is installed.</li>
+
+               <li><strong>Spring Initializr:</strong> Visit <a href="https://start.spring.io/">start.spring.io</a> to generate a project structure.</li>
+
+               <li><strong>Choose Dependencies:</strong> Add "Spring Web," "Spring Data JPA," or others as needed.</li>
+
+               <li><strong>Download & Extract:</strong> Download the generated ZIP, extract it, and open it in an IDE (like IntelliJ IDEA or Eclipse).</li>
+
+               <li><strong>Run:</strong> Execute the <code>main</code> method in the generated <code>...Application.java</code> file.</li>
+            </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFour">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFour">
+           What is the latest version of Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <p>
+            As of <strong>January 2026,</strong> the latest stable version is <strong>Spring Boot 4.0.2.</strong> This version requires Java 17 as a minimum and provides enhanced support for modern Java features and cloud-native deployments.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFive">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFive">
+          What is a "Starter" in Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <p>
+            A <strong>Starter</strong> is a set of convenient dependency descriptors you can include in your application. Instead of manually adding 10 different libraries for a web app, you just add <code>spring-boot-starter-web</code>.
+          </p>
+          <ul>
+            <li><strong>Example:</strong> <code>spring-boot-starter-data-jpa</code> pulls in everything needed for database interaction, including Hibernate and Spring Data.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingSix">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSix">
+          What is the Spring Boot Actuator?
+        </button>
+      </h2>
+      <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <p>
+            The <strong>Actuator</strong> is a sub-project that adds several production-grade services to your application. It provides HTTP endpoints that allow you to "look inside" your running app.
+          </p>
+          <ul>
+            <li><code>/actuator/health:</code> Shows application health status.</li>
+
+            <li><code>/actuator/metrics:</code> Shows memory usage, CPU usage, etc.</li>
+
+            <li><code>/actuator/env:</code> Returns current environment properties.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingSeven">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSeven">
+          How does Auto-Configuration work?
+        </button>
+      </h2>
+      <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <p>
+            Spring Boot looks at the <strong>classpath</strong> (the libraries you've added). If it sees a specific library, it assumes you want to use it and configures it automatically.
+          </p>
+          <p>
+            <strong>Example:</strong> If <code>h2.jar</code> is on the classpath and you haven't configured a database connection, Spring Boot automatically configures an in-memory database for you.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingEight">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseEight">
+          What is Spring Data JPA?
+        </button>
+      </h2>
+      <div id="collapseEight" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <p>
+           <strong> Spring Data JPA</strong> is a layer that makes it easy to implement JPA-based (Java Persistence API) repositories. It reduces the amount of "boilerplate" code required to interact with databases.
+          </p>
+          <ul>
+            <li><strong>Magic Methods:</strong> You can define an interface like <code>findByLastName(String name)</code>, and Spring Data JPA will automatically generate the SQL query for you.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingNine">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseNine">
+          How do you create a REST API in Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseNine" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <p>
+            You use the <code>@RestController</code> and <code>@RequestMapping</code> annotations.
+          </p>
+
+          <script src="https://gist.github.com/pushkar-90/98333ed91ec3595d38b8bbbf1909d1da.js"></script>
+          <p>
+            In this example, visiting <code>localhost:8080/api/greet</code> would return the string "Hello, Spring Boot!".
+          </p>
+        </div>
+      </div>
+    </div>
+
+     <!-- Q10 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTen">
+          What is the difference between Spring and Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseTen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+      <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Feature</th>
+            <th>Spring Framework</th>
+            <th>Spring Boot</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Goal</td>
+            <td>Provides a comprehensive programming model</td>
+            <td>Simplifies Spring development</td>
+        </tr>
+        <tr>
+            <td>Configuration</td>
+            <td>Requires manual XML or Java config</td>
+            <td>Auto-configuration (Convention over Configuration)</td>
+        </tr>
+        <tr>
+            <td>Server</td>
+            <td>Needs an external server (Tomcat)</td>
+            <td>Built-in embedded server</td>
+        </tr>
+        <tr>
+            <td>Complexity</td>
+            <td>High (lots of boilerplate)</td>
+            <td>Low (Rapid Application Development)</td>
+        </tr>
+    </tbody>
+    </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingEleven">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseEleven">
+          What is the @SpringBootApplication annotation and which three annotations does it combine?
+        </button>
+      </h2>
+      <div id="collapseEleven" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Definition and Function
+          </h5>
+           <p>
+            The <code>@SpringBootApplication</code> annotation is a "meta-annotation" used to mark the main class of a Spring Boot application. It serves as the entry point and triggers the framework's automatic setup processes. By placing this on your main class, you enable the fundamental features required to run a standalone Spring application.
+          </p>
+          <br>
+          <h5>The Three Combined Annotations</h5>
+          <p>
+            This single annotation is a convenience wrapper that combines the following three core functionalities:
+          </p>
+          <p>
+            <ul>
+              <li><code>@SpringBootConfiguration</code>:</li>
+                   <ul>
+                      <li>Indicates that the class provides Spring Boot application configuration.</li>
+
+                      <li>It is a specialized version of the standard <code>@Configuration</code> annotation, allowing the framework to automatically find and load your bean definitions.</li>
+                   </ul>
+              <li><code>@EnableAutoConfiguration</code>:</li>
+                    <ul>
+                     <li>Tells Spring Boot to start adding beans based on the libraries found on the classpath.</li>
+
+                     <li>Example: If <code>spring-boot-starter-web</code> is present, this annotation triggers the setup of an embedded Tomcat server and Spring MVC.</li>
+                    </ul>
+              <li><code>@ComponentScan</code>:</li>
+                     <ul>
+                      <li>Directs Spring to search the current package and its sub-packages for components, configurations, and services (classes marked with <code>@Component</code>, <code>@Service</code>, <code>@Repository</code>, or <code>@RestController</code>).</li>
+
+                      <li>This allows the framework to automatically register your classes as Spring Beans.</li>
+                     </ul>
+            </ul>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwelve">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwelve">
+           What is the difference between application.properties and application.yml?
+        </button>
+      </h2>
+      <div id="collapseTwelve" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+          Core Differences
+          </h5>
+          <p>
+          Both <code>application.properties</code> and <code>application.yml</code> (YAML) are used to configure Spring Boot applications. While they achieve the same end goal of providing configuration metadata, they differ significantly in syntax and structure.
+          </p>
+            <div class="container mt-5">
+    <div class="table-responsive">
+        <table class="table table-hover table-striped align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col"><code>application.properties</code></th>
+                    <th scope="col"><code>application.yml</code></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Format</th>
+                    <td>Key-Value pairs.</td>
+                    <td>Hierarchical/Tree structure.</td>
+                </tr>
+                <tr>
+                    <th scope="row">Readability</th>
+                    <td>Can become repetitive with long keys.</td>
+                    <td>Highly readable due to indentation.</td>
+                </tr>
+                <tr>
+                    <th scope="row">Repetition</th>
+                    <td>Requires full prefix for every line.</td>
+                    <td>Uses indentation to group related settings.</td>
+                </tr>
+                <tr>
+                    <th scope="row">List Support</th>
+                    <td>Uses indexed keys (e.g., <code>list[0]</code>).</td>
+                    <td>Uses native YAML list syntax (<code>-</code>).</td>
+                </tr>
+                <tr>
+                    <th scope="row">Profiles</th>
+                    <td>Requires separate files (e.g., <code>application-dev.properties</code>).</td>
+                    <td>Supports multi-profile documents in a single file using <code>---</code> separators.</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <hr>
+        <h5>Syntax Comparison</h5>
+        <p><code>application.properties</code> Properties files use a flat structure. This can lead to significant redundancy as the application grows:</p>
+        <script src="https://gist.github.com/pushkar-90/e3b46ef467d98e4711914aaea28b59ab.js"></script>
+        <p><code>application.yml</code> YAML uses indentation (spaces) to represent hierarchy, which is more concise and visually organized:</p>
+        <script src="https://gist.github.com/pushkar-90/9cef4250fa111d3ca933fdbf9c25eba5.js"></script>
+        
+          <h5>Key Technical Considerations</h5>
+          <p>
+            <ul>
+             <li><strong>Loading Order:</strong> If both files exist in the same location, Spring Boot will load <code>application.properties</code> after <code>application.yml</code>, meaning the properties file will override the YAML file.</li>
+
+             <li><strong>Limitations:</strong> Unlike properties files, YAML files cannot be loaded using the <code>@PropertySource</code> annotation; they must be loaded via the main Spring Boot application configuration.</li>
+            </ul>
+        </p>
+               </div>
+              </div>
+            </div>
+          </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirteen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirteen">
+          How do Spring Boot Profiles work and how do you activate them?
+        </button>
+      </h2>
+      <div id="collapseThirteen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Definition and Purpose</h5>
+            <p>
+              <strong>Spring Boot Profiles</strong> provide a way to segregate parts of your application configuration and make it available only in certain environments (e.g., Development, Testing, Production). This prevents the need to change code when deploying to different infrastructures.
+            </p>
+            <hr>
+           <h5>Configuration Methods</h5>
+             <p>You can define profile-specific properties using two primary naming conventions:</p>
+           <ul>
+             <li><strong>Properties Files:</strong> Create files named <code>application-{profile}.properties</code>.</li>
+            <ul>
+             <li>Example: <code>application-dev.properties</code> and <code>application-prod.properties</code>.</li>
+            </ul>
+             <li><strong>YAML Files:</strong> Use a single <code>application.yml</code> file with document separators (<code>---</code>) to define blocks for different profiles.</li>
+           </ul>
+             <br>
+             <h5>How to Activate Profiles</h5>
+             <p>
+              There are several ways to tell Spring Boot which profile to use at runtime:
+             <ul>
+               <li><strong>Application Properties:</strong> Set <code>spring.profiles.active=prod</code> inside the default <code>application.properties</code> file.</li>
+
+               <li><strong>Command Line:</strong> Pass an argument when running the JAR file:</li>
+               <ul>
+                 <li><code>java -jar app.jar --spring.profiles.active=prod</code></li>
+               </ul>
+               <li><strong>JVM System Parameter:</strong> Use the <code>-D</code> flag:</li>
+                <ul>
+                  <li><code>java -Dspring.profiles.active=prod -jar app.jar</code></li>
+                </ul>
+               <li><strong>Environment Variables:</strong> Set an OS environment variable named <code>SPRING_PROFILES_ACTIVE</code>.</li>
+
+               <li><strong>Programmatically:</strong> Use <code>SpringApplication.setAdditionalProfiles("dev")</code> in the main method before running the app.</li>
+             </ul>
+             </p>
+             <h5>Usage in Code</h5>
+
+               <p>Beyond configuration files, you can use profiles to control bean creation:</p>
+             <ul><li><strong>@Profile Annotation:</strong> Apply <code>@Profile("dev")</code> to a class or a <code>@Bean</code> method. That bean will only be loaded into the Application Context if the "dev" profile is active.</li></ul>
+             
+        </div>
+      </div>
+    </div>
+
+    <!-- Q14 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFourteen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFourteen">
+          What is the role of the CommandLineRunner and ApplicationRunner interfaces?
+        </button>
+      </h2>
+      <div id="collapseFourteen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+          Role and Purpose
+          </h5>
+          <p>
+          The <code>CommandLineRunner</code> and <code>ApplicationRunner</code> interfaces are used to execute a specific block of code immediately after the Spring ApplicationContext is loaded and the application has started, but before it begins handling requests.
+          </p>
+          <p>They are commonly used for "startup" tasks such as:</p>
+          <ul>
+            <li>Seeding a database with initial data.</li>
+
+            <li>Checking if specific environment variables are set.</li>
+
+            <li>Starting background processes or messaging listeners.</li>
+          </ul>
+          <hr>
+          <h5>Key Differences</h5>
+          <p>The primary difference between the two is how they handle command-line arguments.</p>
+            <div class="container mt-4">
+    <div class="table-responsive">
+        <table class="table table-hover table-striped border">
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">Feature</th>
+                    <th scope="col">CommandLineRunner</th>
+                    <th scope="col">ApplicationRunner</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Method Signature</th>
+                    <td><code>run(String... args)</code></td>
+                    <td><code>run(ApplicationArguments args)</code></td>
+                </tr>
+                <tr>
+                    <th scope="row">Argument Type</th>
+                    <td>Raw <code>String</code> array.</td>
+                    <td>Sophisticated <code>ApplicationArguments</code> object.</td>
+                </tr>
+                <tr>
+                    <th scope="row">Data Parsing</th>
+                    <td>Requires manual parsing of strings.</td>
+                    <td>Provides built-in methods to access "option" (e.g., <code>--key=value</code>) and "non-option" arguments.</td>
+                </tr>
+            </tbody>
+        </table>
+           <h5>Implementation Details</h5>
+           <ul>
+              <li><strong>Registration:</strong> You can implement these interfaces in a class marked with <code>@Component</code>, or define them as a <code>@Bean</code> in a configuration class.</li>
+
+              <li><strong>Ordering:</strong> If multiple runners are defined, you can control their execution sequence using the <code>@Order</code> annotation or the <code>Ordered</code> interface.</li>
+
+              <li><strong>Exception Handling:</strong> If the <code>run</code> method throws an exception, the application will fail to start and shut down.</li>
+           </ul>
+           
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <!-- Q15 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFifteen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFifteen">
+          How does Spring Boot handle Externalized Configuration?
+        </button>
+      </h2>
+      <div id="collapseFifteen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Overview
+          </h5>
+           <p>
+            Spring Boot uses <strong>Externalized Configuration</strong> allow the same application code to work in different environments. You can use properties files, YAML files, environment variables, and command-line arguments to feed configuration into your beans.          
+          </p>
+          <h5>The Hierarchy of Overriding</h5>
+          <p>
+            Spring Boot uses a specific order of precedence to resolve configuration conflicts. If a property is defined in multiple places, the higher-priority source wins.
+          </p>
+          <h5>Order of Precedence (from highest to lowest):</h5>
+             <ol>
+              <li><strong>Command-line arguments</strong> (e.g., <code>--server.port=9000</code>).</li>
+
+              <li><strong>Java System properties</strong> (<code>-Dserver.port=9000</code>).</li>
+
+              <li><strong>OS Environment variables</strong>.</li>
+
+              <li><strong>Profile-specific application properties</strong> (e.g., <code>application-dev.properties</code>) outside of the packaged JAR.</li>
+
+              <li><strong>Profile-specific application properties</strong> inside the packaged JAR.</li>
+
+              <li><strong>Application properties</strong> (<code>application.properties</code>) outside of the packaged JAR.</li>
+
+              <li><strong>Application properties</strong> inside the packaged JAR.</li>
+             </ol>
+
+             <h5>Methods for Accessing Configuration</h5>
+              <p>To inject these external values into your Java code, Spring Boot provides two primary mechanisms:</p>
+              <ul>
+                <li><code>@Value("${property.name}")</code>: Used for injecting individual values directly into fields. It is simple but can become disorganized if you have many properties.</li>
+
+                <li><code>@ConfigurationProperties</code>:</li>
+                <ul>
+                <li>Provides <strong>type-safe</strong> configuration by mapping groups of properties to a Java object.</li>
+
+                <li>Supports hierarchical structures and validation.</li>
+
+                <li>Example: Mapping all properties starting with <code>mail.*</code> to a <code>MailProperties</code> class.</li>
+                </ul>
+              </ul>
+              <h5>Relaxed Binding</h5>
+                <p>Spring Boot uses "relaxed binding," meaning the property name in the configuration file doesn't have to be an exact match with the field name in the code.</p>
+               <ul>
+                <li><strong>Property source<:</strong> <code>spring.my-example.url</code>, <code>SPRING_MYEXAMPLE_URL</code>, or <code>spring.myExample.url</code></li>
+
+                <li><strong>Java field:</strong> <code>myExampleUrl</code></li>
+
+                <li>All of the above will successfully bind to the same field.</li>
+               </ul>
+
+        </div>
+      </div>
+    </div>
+
+     <!-- Q16 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingSixteen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSixteen">
+          What is the Spring Initializr and how does it speed up development?
+        </button>
+      </h2>
+      <div id="collapseSixteen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Overview
+          </h5>
+           <p>
+           <strong>Spring Initializr</strong> is a web-based service (accessible via start.spring.io) that acts as a project bootstrapping tool. It allows developers to generate a pre-configured Spring Boot project structure with all the necessary dependencies and build settings.          
+          </p>
+          <h5>Key Features</h5>
+          <ul>
+          <li><strong>Build Tool Selection:</strong> Choose between Maven or Gradle.</li>
+
+          <li><strong>Language Support:</strong> Supports Java, Kotlin, and Groovy.</li>
+
+          <li><strong>Version Management:</strong> Automatically selects compatible versions of Spring Boot and the selected Java version (e.g., Java 17, 21).</li>
+
+          <li><strong>Dependency Management:</strong> Offers a searchable directory of "Starters" (Web, Security, Data JPA, etc.), which are then automatically added to the <code>pom.xml</code> or <code>build.gradle</code> file.</li>
+
+          <li><strong>Metadata Configuration:</strong> Allows customization of Group ID, Artifact ID, and Package name.</li>
+          </ul>
+          <h5>How it Speeds Up Development</h5>
+          <ul>
+             <li><strong>Eliminates Boilerplate:</strong> You don't have to manually create the directory structure (<code>src/main/java</code>, <code>src/main/resources,</code> etc.).</li>
+
+             <li><strong>Automates Dependency Resolution:</strong> It handles the complex "dependency hell" by ensuring all selected libraries are compatible with the specific Spring Boot version chosen.</li>
+
+             <li><strong>Ready-to-Run:</strong> The generated project includes the <code>@SpringBootApplication</code> main class and an empty configuration file, allowing you to run the app immediately after downloading.</li>
+
+             <li><strong>IDE Integration:</strong> Most modern IDEs (IntelliJ IDEA, Eclipse, VS Code) have Spring Initializr built-in, allowing you to create projects without leaving the editor.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Q17 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingSeventeen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSeventeen">
+          What is the difference between @Component, @Service, and @Repository?
+        </button>
+      </h2>
+      <div id="collapseSeventeen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Core Definitions
+          </h5>
+           <p>
+           All three annotations—<code>@Component</code>, <code>@Service</code>, and <code>@Repository</code>—are specialized versions of the same base annotation. They serve as "markers" that tell Spring to automatically detect the class during <strong>component scanning</strong> and register it as a <strong>Spring Bean</strong> in the Application Context.        
+          </p>
+          <hr>
+          <h5>Comparison Table</h5>
+          <div class="container mt-5">
+    <div class="table-responsive">
+        <table class="table table-hover table-striped align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">Annotation</th>
+                    <th scope="col">Purpose</th>
+                    <th scope="col">Architectural Layer</th>
+                    <th scope="col">Special Functionality</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row"><code>@Component</code></th>
+                    <td>Generic stereotype.</td>
+                    <td>Any</td>
+                    <td>None; used when the class doesn't fit a specific layer.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>@Service</code></th>
+                    <td>Marks a service bean.</td>
+                    <td><strong>Service Layer</strong></td>
+                    <td>None; used to indicate that the class contains business logic.</td>
+                </tr>
+                <tr>
+                    <th scope="row"><code>@Repository</code></th>
+                    <td>Marks a data access bean.</td>
+                    <td><strong>Persistence Layer</strong></td>
+                    <td>
+                        <strong>Exception Translation</strong>: Converts low-level database exceptions into Spring's <code>DataAccessException</code>.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+          <hr>
+        <h5>Key Distinctions</h5>
+        <ul>
+          <li><code>@Component</code> (<strong>The Parent</strong>): This is the most general annotation. Technically, you could use <code>@Component</code> for every bean in your application, and it would function correctly. However, it is considered poor practice because it lacks semantic meaning.</li>
+
+          <li><code>@Service</code> (<strong>Semantic Naming</strong>): Like <code>@Component</code>, it has no extra specialized behavior. It is used strictly for readability and to define the middle tier of your application where the business rules reside.</li>
+
+          <li><code>@Repository</code> (<strong>The Exception Handler</strong>): This is more than just a label. It tells Spring to catch platform-specific exceptions (like <code>SQLException</code>) and re-throw them as consistent, unchecked Spring exceptions. This makes your data access code more robust and portable across different database technologies.</li>
+        </ul>
+
+        <h5>Usage Recommendation</h5>
+          <p>Always use the most specific annotation possible. Use <code>@Repository</code> for DAO classes, <code>@Service</code> for business logic classes, and only fall back to <code>@Component</code> for utility classes or cross-cutting concerns that don't belong to a specific layer.</p>
+          </div>
+         </div>
+        </div>
+      </div>
+    </div> 
+     
+     <!-- Q18 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingEighteen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseEighteen">
+          How do you exclude a specific Auto-Configuration class?
+        </button>
+      </h2>
+      <div id="collapseEighteen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Methods for Exclusion
+          </h5>
+           <p>
+           Even though Auto-Configuration is one of Spring Boot's most powerful features, there are scenarios—such as using a custom database setup or a specific security configuration—where you may need to disable a specific auto-configured bean or class.          
+          </p>
+          <hr>
+          <ol>
+            <li>Using the <code>@SpringBootApplication</code> Annotation</li>
+            <p>The most common way to exclude a class is via the <code>exclude</code> attribute on the main application class. This tells Spring Boot to ignore specific auto-configuration classes during the startup process.</p>
+            <script src="https://gist.github.com/pushkar-90/edbf9aeb9e14bcef0a131322ec837075.js"></script>
+            <li> Using the <code>@EnableAutoConfiguration</code> Annotation</li>
+            <p>If you are using <code>@EnableAutoConfiguration</code> separately (rather than through the <code>@SpringBootApplication</code> wrapper), you can use the same <code>exclude</code> attribute:</p>
+            <ul>
+              <li><strong>By Class:</strong><code> @EnableAutoConfiguration(exclude = {SecurityAutoConfiguration.class})</code></li>
+              <li><strong>By Class Name (String):</strong><code> @EnableAutoConfiguration(excludeName = {"org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration"})</code></li>
+              <ul>
+                <li>Note: Use <code>excludeName</code> if the class is not on your current compile-time classpath.</li>
+              </ul>
+            </ul>
+            <li>Via Application Properties</li>
+            <p>You can also exclude auto-configuration classes externally without changing the source code. This is particularly useful for environment-specific exclusions.</p>
+            <ul>
+              <li>In <code>application.properties</code>:</li>
+              <script src="https://gist.github.com/pushkar-90/d324bc3bc94021f3169e576c5d5bc835.js"></script>
+              <li>In <code>application.yml</code>:</li>
+              <script src="https://gist.github.com/pushkar-90/de2bdb356b0c33d1b512f9720fc9d7ae.js"></script>
+            </ul>
+          </ol>
+            <li>Why Exclude Auto-Configuration?</li>
+            <ul>
+              <li><strong>Custom Implementations:</strong> You want to provide your own complex bean definition and prevent Spring from creating its default version.</li>
+              <li><strong>Performance:</strong> Disabling unnecessary features (like embedded MongoDB or Mail services) can slightly improve startup time.</li>
+              <li><strong>Troubleshooting:</strong> Temporarily disabling a specific module to isolate a configuration error.</li>
+            </ul>
+        </div>
+      </div>
+    </div>
+     
+    <!-- Q19 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingNineteen">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseNineteen">
+          What is the difference between @Controller and @RestController?
+        </button>
+      </h2>
+      <div id="collapseNineteen" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Core Definitions
+          </h5>
+           <p>
+           In Spring Boot, both annotations are used to define classes that handle incoming HTTP requests. However, they differ in how they process the data and what they return to the client.        
+          </p>
+          <hr>
+          <h5>Comparison Table</h5>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover border">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col"><code>@Controller</code></th>
+        <th scope="col"><code>@RestController</code></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Purpose</th>
+        <td>Used for traditional web applications with views.</td>
+        <td>Used for RESTful web services (APIs).</td>
+      </tr>
+      <tr>
+        <th scope="row">Return Value</th>
+        <td>Typically returns a <strong>String</strong> (the name of a View/HTML template).</td>
+        <td>Returns <strong>Data</strong> (JSON or XML) directly in the HTTP response body.</td>
+      </tr>
+      <tr>
+        <th scope="row">Response Body</th>
+        <td>Requires <code>@ResponseBody</code> on every method to return data.</td>
+        <td>Includes <code>@ResponseBody</code> by default for all methods.</td>
+      </tr>
+      <tr>
+        <th scope="row">Model Support</th>
+        <td>Frequently uses the <code>Model</code> object to pass data to a template.</td>
+        <td>Does not use a View model; serializes objects directly.</td>
+      </tr>
+    </tbody>
+  </table>
+<hr>
+  <h5>Key Distinctions</h5>
+  <ul>
+    <li><code>@Controller</code> <strong>(Traditional Web):</strong></li>
+    <ul>
+      <li>It is a stereotype for the presentation layer.</li>
+      <li>When a method returns a String like <code>"home"</code>, the Spring ViewResolver looks for a file named <code>home.html</code> (if using Thymeleaf) to render.</li>
+      <li>To return data (like a JSON object) from a specific method in a <code>@Controller</code>, you must manually add the <code>@ResponseBody</code> annotation to that method.</li>
+    </ul>
+    <li><code>@RestController</code> <strong>(API Development):</strong></li>
+    <ul>
+      <li>This is a convenience annotation that combines <code>@Controller</code> and <code>@ResponseBody</code>.</li>
+      <li>It assumes that every method in the class will return a data object rather than a visual template.</li>
+      <li>Spring automatically uses <strong>HttpMessageConverters</strong> (like Jackson for JSON) to convert your Java objects into the format requested by the client.</li>
+    </ul>
+  </ul>
+  <h5>Code Comparison</h5>
+  <h5>Using @Controller:</h5>
+  <script src="https://gist.github.com/pushkar-90/6666989e38f3bd8ac056a20da3870c0b.js"></script>
+  <h5>Using @RestController:</h5>
+  <script src="https://gist.github.com/pushkar-90/67c9a08edff49e6f76ef62ba5ea8e0d7.js"></script>
+</div>
+        </div>
+      </div>
+    </div> 
+
+    <!-- Q20 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwenty">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwenty">
+          How do you handle Exception Handling globally using @ControllerAdvice?
+        </button>
+      </h2>
+      <div id="collapseTwenty" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Overview
+          </h5>
+           <p>
+           In Spring Boot, <code>@ControllerAdvice</code> is a specialized interceptor that allows you to handle exceptions across the entire application in one global, centralized location. Instead of using <code>try-catch</code> blocks in every controller method, you can define how to respond to specific errors once.       
+          </p>
+          
+          <h5>Mechanism: How It Works</h5>
+          <p>A class annotated with <code>@ControllerAdvice</code> acts as a "global interceptor" for exceptions thrown by any method in any <code>@Controller</code> or <code>@RestController</code>. When an exception occurs, Spring searches this class for a matching handler method.</p>
+          <ul>
+            <li><code>@ExceptionHandler</code>: Used inside the advice class to define which specific exception type the method should catch (e.g., <code>EntityNotFoundException.class</code>).</li>
+            <Li><code>@ResponseStatus</code>: Optionally used to define the specific HTTP status code (like 404 or 500) that should be returned.</Li>
+          </ul>
+          <hr>
+          <h5>Implementation Example</h5>
+          <p>Below is a standard implementation for a global error handler that returns a structured JSON error response.</p>
+          <script src="https://gist.github.com/pushkar-90/b4fc4e265c3484c92c1d73289e8140db.js"></script>
+
+          <h5>Key Benefits</h5>
+          <ul>
+            <li><strong>Consistency:</strong> Ensures that every error response follows the same data structure (e.g., always including a timestamp and error code).</li>
+            <li><strong>Code Cleanliness:</strong> Removes error-handling logic from business controllers, making them easier to read and maintain.</li>
+            <li><strong>Centralization:</strong> Allows for easy updates to error-handling logic in a single file rather than hunting through dozens of controllers.</li>
+            <li><strong>Type Safety:</strong> You can target specific exception hierarchies, allowing for different responses for validation errors versus database errors.</li>
+          </ul>
+          <br>
+          <h5>Difference: @ControllerAdvice vs @RestControllerAdvice</h5>
+          <p>Just like <code>@Controller</code> vs <code>@RestController</code>, <code>@RestControllerAdvice</code> is a convenience annotation that combines <code>@ControllerAdvice</code> and <code>@ResponseBody</code>. It ensures that the return value of the error handler is automatically converted into JSON/XML for the response body.</p>
+        </div>
+      </div>
+    </div> 
+     <!-- Q21 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyOne">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyOne">
+          What is the purpose of the spring-boot-starter-web dependency?
+        </button>
+      </h2>
+      <div id="collapseTwentyOne" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Core Purpose
+          </h5>
+           <p>
+           The <code>spring-boot-starter-web</code> is a "starter" dependency that bundles all the necessary libraries to build web applications, including RESTful services, using Spring MVC. It follows the "opinionated" approach of Spring Boot by providing a pre-configured stack so you don't have to manually import individual dependencies for routing, JSON parsing, or server management.      
+          </p>
+          <hr>
+          <h5>Key Components Included</h5>
+          <p>When you add this single dependency to your <code>pom.xml</code> or <code>build.gradle</code>, it transitively pulls in the following core modules:</p>
+          <ul>
+            <li><strong>Spring MVC:</strong> The framework used to build web components like Controllers and View Resolvers.</li>
+            <li><strong>Embedded Tomcat:</strong> By default, it includes an Apache Tomcat server, allowing the application to run as a standalone <code>.jar</code> file without an external server installation.</li>
+            <li><strong>Jackson:</strong> A library used for automatic serialization and deserialization of Java objects to and from <strong>JSON</strong>.</li>
+            <li><strong>Validation:</strong> Provides Hibernate Validator for handling <code>@Valid</code> and JSR-303 bean validation.</li>
+            <li><strong>Spring Boot Starter:</strong> The base starter that includes auto-configuration support, logging (Logback), and YAML support.</li>
+          </ul>
+          <br>
+          <h5>Usage Scenarios</h5>
+          <p>This dependency is required for:</p>
+          <ol>
+            <li><strong>REST APIs:</strong> Building endpoints that return JSON or XML data.</li>
+            <li><strong>Traditional Web Apps:</strong> Serving HTML pages using template engines like Thymeleaf or FreeMarker.</li>
+            <li><strong>Microservices:</strong> Creating the web-based communication layer for service-to-service interaction.</li>
+          </ol>
+          <hr>
+          <h5>Comparison: Web vs. WebFlux</h5>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">spring-boot-starter-web</th>
+        <th scope="col">spring-boot-starter-webflux</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Model</th>
+        <td>Blocking / Synchronous (One thread per request).</td>
+        <td>Non-blocking / Asynchronous (Event-loop).</td>
+      </tr>
+      <tr>
+        <th scope="row">Stack</th>
+        <td>Servlet-based (Spring MVC).</td>
+        <td>Reactive-stack (Project Reactor).</td>
+      </tr>
+      <tr>
+        <th scope="row">Server</th>
+        <td>Default: Tomcat.</td>
+        <td>Default: Netty.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+        </div>
+      </div>
+    </div> 
+
+    <!-- Q22 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyTwo">
+          How do you implement Pagination and Sorting in Spring Data JPA?
+        </button>
+      </h2>
+      <div id="collapseTwentyTwo" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Overview
+          </h5>
+           <p>
+           Spring Data JPA provides built-in support for <strong>Pagination</strong> and <strong>Sorting</strong> through the <code>PagingAndSortingRepository</code> interface (which <code>JpaRepository</code> extends). This allows you to retrieve large datasets in smaller, manageable chunks and organize them by specific fields without writing manual SQL. 
+          </p>
+          <hr>
+          <ol>
+            <li><strong>Repository Interface</strong></li>
+            <p>To enable these features, your repository must extend <code>JpaRepository</code> or <code>PagingAndSortingRepository</code>.</p>
+            <script src="https://gist.github.com/pushkar-90/566971a55ea05543622a87aebcf13c68.js"></script>
+            <li><strong>Using Pageable and Sort</strong></li>
+            <p>The core of the implementation lies in the <code>Pageable</code> interface and the <code>PageRequest</code> implementation.</p>
+            <ul>
+              <li><strong>Sorting Only:</strong> Use the <code>Sort</code> class to define fields and directions.</li>
+              <ul>
+                <li><strong>Example:</strong> <code>Sort.by("price").descending()</code></li>
+              </ul>
+              <li><strong>Pagination:</strong> Use <code>PageRequest.of(pageNumber, pageSize)</code>.</li>
+              <li><strong>Combined:</strong> <code>PageRequest.of(pageNumber, pageSize, Sort.by("price").ascending()).</code></li>
+            </ul>
+            <hr>
+            <li><strong>Implementation in the Service Layer</strong></li>
+            <p>The service layer typically converts raw parameters (from a controller) into a <code>PageRequest</code> object.</p>
+            <div class="container mt-4">
+  <div class="table-responsive">
+    <table class="table table-striped table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th scope="col" style="width: 25%;">Component</th>
+          <th scope="col">Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Page Number</th>
+          <td>The zero-based index of the page to retrieve (e.g., 0 for the first page).</td>
+        </tr>
+        <tr>
+          <th scope="row">Page Size</th>
+          <td>The number of records to return per page.</td>
+        </tr>
+        <tr>
+          <th scope="row">Page Object</th>
+          <td>The returned container that includes the data (List) plus metadata (total elements, total pages, current page).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+   <h5>Example Service Method:</h5>
+   <script src="https://gist.github.com/pushkar-90/f2b19989e9cc7b609ecd23985d94112d.js"></script>
+   <li><strong>The Page Response</strong></li>
+   <p>When you return a <code>Page<T></code> object, Spring Boot serializes it into a JSON structure that helps frontend clients manage navigation:</p>
+    <ul>
+      <li><code>content</code>: The list of items for the current page.</li>
+      <li><code>totalElements</code>: Total number of rows in the database.</li>
+      <li><code>totalPages:</code> Total pages calculated based on size.</li>
+      <li><code>number:</code> Current page index.</li>
+    </ul>
+          </ol>
+        </div>
+      </div>
+    </div> 
+
+     <!-- Q23 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyThree">
+           What is the difference between an Embedded Server and a standalone server?
+        </button>
+      </h2>
+      <div id="collapseTwentyThree" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>
+           Core Definitions
+          </h5>
+           <p>
+           A <strong>Standalone Server</strong> is a separate software installation (like Tomcat, WildFly, or GlassFish) that exists independently of your application. You must deploy your application code (usually as a <code>.war</code> file) into this pre-installed environment.
+          </p>
+          <p>An <strong>Embedded Server</strong> is a library (like <code>tomcat-embed-core</code>) that is bundled directly inside your application’s <code>.jar</code> file. When you run your application, the server starts as part of the application process.</p>
+          <hr>
+          <h5>Key Comparison</h5>
+          <div class="container mt-4">
+  <div class="table-responsive">
+    <table class="table table-striped table-hover align-middle">
+      <thead class="table-dark">
+        <tr>
+          <th scope="col" style="width: 20%;">Feature</th>
+          <th scope="col">Embedded Server (Spring Boot Default)</th>
+          <th scope="col">Standalone Server (Traditional)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Packaging</th>
+          <td>Packaged as a <strong>FAT JAR</strong>.</td>
+          <td>Packaged as a <strong>WAR</strong> file.</td>
+        </tr>
+        <tr>
+          <th scope="row">Installation</th>
+          <td>No server installation required on the host.</td>
+          <td>Server must be installed and configured on the host.</td>
+        </tr>
+        <tr>
+          <th scope="row">Deployment</th>
+          <td>Run via simple command: <code>java -jar app.jar</code>.</td>
+          <td>Copy WAR file to the server's <code>webapps</code> folder.</td>
+        </tr>
+        <tr>
+          <th scope="row">Versions</th>
+          <td>Server version is managed via project dependencies.</td>
+          <td>Server version is fixed by the infrastructure team.</td>
+        </tr>
+        <tr>
+          <th scope="row">Configuration</th>
+          <td>Configured via <code>application.properties</code>.</td>
+          <td>Configured via server-specific files (e.g., <code>server.xml</code>).</td>
+        </tr>
+        <tr>
+          <th scope="row">Isolation</th>
+          <td>Each app has its own dedicated server process.</td>
+          <td>Multiple apps often share one server instance.</td>
+        </tr>
+      </tbody>
+    </table>
+    <hr>
+    <h5>Advantages of Embedded Servers</h5>
+    <ul>
+      <li><strong>Simplified Deployment:</strong> You only need a Java Runtime Environment (JRE) on the target machine. This is ideal for Docker containers and cloud-native environments.</li>
+      <li><strong>Consistency:</strong> The server version is exactly the same in Development, Testing, and Production, eliminating "it works on my machine" issues.</li>
+      <li><strong>Easy Scaling:</strong> Since each instance is self-contained, you can easily spin up multiple instances of a microservice on different ports or containers.</li>
+      <li><strong>Version Control:</strong> Server configurations and version upgrades are handled in your code (e.g., <code>pom.xml</code>), making them part of your version control history.</li>      
+    </ul>
+    <h5>When to Use a Standalone Server</h5>
+    <ul>
+      <li>When your organization has a dedicated operations team that manages large, centralized application server clusters.</li>
+      <li>When you need to deploy multiple different applications into a single shared environment to save memory resources (though this is becoming less common with the rise of Microservices).</li>
+    </ul>
+  </div>
+</div>
+    </div> 
+      </div>
+    </div>
+    <!-- Q24 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyFour">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyFour">
+           How do you use the RestTemplate vs. the modern WebClient?
+        </button>
+      </h2>
+      <div id="collapseTwentyFour" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <h5>
+           Overview
+          </h5>
+           <p>
+           In Spring Boot, both <code>RestTemplate</code> and <code>WebClient</code> are used to make HTTP requests to external services. While <code>RestTemplate</code> has been the standard for years, <code>WebClient</code> is the modern, preferred alternative introduced in Spring 5.
+          </p>
+          <hr>
+          <h5>Key Comparison</h5>
+           <div class="container mt-4">
+  <div class="table-responsive">
+    <table class="table table-striped table-hover align-middle">
+      <thead class="table-dark">
+        <tr>
+          <th scope="col" style="width: 20%;">Feature</th>
+          <th scope="col">RestTemplate</th>
+          <th scope="col">WebClient</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Programming Model</th>
+          <td>Synchronous / Blocking.</td>
+          <td>Asynchronous / Non-blocking (Reactive).</td>
+        </tr>
+        <tr>
+          <th scope="row">Library</th>
+          <td>Spring Web (Servlet API).</td>
+          <td>Spring WebFlux (Project Reactor).</td>
+        </tr>
+        <tr>
+          <th scope="row">Efficiency</th>
+          <td>One thread per request; scales poorly.</td>
+          <td>High concurrency with fewer threads.</td>
+        </tr>
+        <tr>
+          <th scope="row">Status</th>
+          <td><strong>Maintenance Mode</strong> (no new features).</td>
+          <td>Active Development (Modern standard).</td>
+        </tr>
+        <tr>
+          <th scope="row">API Style</th>
+          <td>Template-based (Method-heavy).</td>
+          <td>Functional / Fluent API (Chainable).</td>
+        </tr>
+      </tbody>
+    </table>
+    <hr>
+    <ol>
+      <li><strong>RestTemplate (Legacy/Standard)</strong></li>
+      <p><code>RestTemplate</code> blocks the executing thread until the response is received. It is simple to use for traditional applications where high concurrency is not a primary concern.</p>
+      <h5>Example Usage:</h5>
+      <script src="https://gist.github.com/pushkar-90/dd1c15878342c0b51d7f9fbe480caf7a.js"></script>
+      <li><strong>WebClient (Modern/Recommended)</strong></li>
+      <p><code>WebClient</code> belongs to the WebFlux library but can be used in both synchronous and asynchronous applications. It supports streaming and is highly efficient under heavy load.</p>
+      <h5>Example Usage (Non-blocking):</h5>
+      <script src="https://gist.github.com/pushkar-90/0b367bafa3a6c36bd442fc0e60c2d427.js"></script>
+      <p><strong>Example Usage (Synchronous/Blocking):</strong> If you are in a standard Spring Boot Web app but want to use <code>WebClient</code> synchronously, you can append <code>.block():</code></p>
+      <script src="https://gist.github.com/pushkar-90/218d3732760dacc4d503cf6a310a5195.js"></script>
+      <h5>Why Switch to WebClient?</h5>
+      <ul>
+        <li><strong>Future-Proof:</strong> Spring has officially placed <code>RestTemplate</code> in maintenance mode.</li>
+        <li><strong>Functional API:</strong> The builder-style syntax is more readable and flexible</li>
+        <li><strong>Error Handling:</strong> Provides better built-in mechanisms for retries and status code handling.</li>
+      </ul>
+    </ol>
+  </div>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q25 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyFive">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyFive">
+           What is Spring WebFlux and when should you use Reactive Programming?
+        </button>
+      </h2>
+      <div id="collapseTwentyFive" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <h5>
+           Overview
+          </h5>
+           <p>
+           <strong>Spring WebFlux</strong> is a non-blocking, reactive-stack web framework introduced in Spring 5. It is designed to handle a massive number of concurrent connections with very few threads, unlike the traditional <strong>Spring MVC</strong>, which uses a "one thread per request" model.
+          </p>
+          <p>It is built on <strong>Project Reactor</strong> and uses reactive types like <strong>Mono</strong> (for 0–1 elements) and <strong>Flux</strong> (for 0–N elements).</p>
+          <hr>
+          <h5>Key Comparison: Spring MVC vs. Spring WebFlux</h5>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col" style="width: 25%;">Feature</th>
+        <th scope="col">Spring MVC</th>
+        <th scope="col">Spring WebFlux</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Model</th>
+        <td>Blocking / Synchronous.</td>
+        <td>Non-blocking / Asynchronous.</td>
+      </tr>
+      <tr>
+        <th scope="row">Stack</th>
+        <td>Servlet API (Thread-per-request).</td>
+        <td>Event-loop (Event-driven).</td>
+      </tr>
+      <tr>
+        <th scope="row">Concurrency</th>
+        <td>Limited by thread pool size.</td>
+        <td>Highly scalable with fixed threads.</td>
+      </tr>
+      <tr>
+        <th scope="row">Default Server</th>
+        <td>Apache Tomcat.</td>
+        <td>Netty.</td>
+      </tr>
+      <tr>
+        <th scope="row">Data Types</th>
+        <td>Imperative (<code>List&lt;T&gt;</code>, <code>Object</code>).</td>
+        <td>Reactive (<code>Mono&lt;T&gt;</code>, <code>Flux&lt;T&gt;</code>).</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>When to Use Reactive Programming</h5>
+  <p>Reactive programming introduces complexity in debugging and a steep learning curve. Therefore, it should only be used in specific scenarios:</p>
+  <ul>
+    <li><strong>High Concurrency:</strong> When your application needs to handle thousands of simultaneous connections without consuming massive amounts of RAM for thread stacks.</li>
+    <li><strong>I/O Intensive Tasks:</strong> When your service spends a lot of time waiting for other services (Microservices) or slow database queries. Reactive programming allows the thread to perform other work while waiting for the I/O to complete.</li>
+    <li><strong>Streaming Data:</strong> When you need to push data to clients in real-time (e.g., live stock tickers, chat applications, or telemetry data).</li>
+    <li><strong>Limited Resources:</strong> When running in environments with constrained CPU and memory, as WebFlux utilizes resources more efficiently than blocking frameworks.</li>
+  </ul>
+  <h5>When to Avoid It</h5>
+  <ul>
+    <li>If your application is a simple CRUD app with a small user base.</li>
+    <li>If you are using <strong>blocking drivers</strong> (like traditional JDBC for relational databases). Since the "chain" is only as strong as its weakest link, one blocking call in a reactive flow will block the entire event loop.</li>
+    <li>If your team is not experienced with functional programming and the Reactor API, as stack traces in reactive code are significantly harder to read.</li>
+  </ul>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q26 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentySix">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentySix">
+           How do you integrate Spring Security with a Spring Boot application?
+        </button>
+      </h2>
+      <div id="collapseTwentySix" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <h5>
+           Overview
+          </h5>
+           <p>
+           Spring Security is integrated into Spring Boot through <strong>Auto-Configuration.</strong> By simply adding the security starter, Spring Boot secures all HTTP endpoints by default using <strong>Basic Authentication.</strong>
+          </p>
+          <ol>
+            <li><strong>Dependency Integration</strong></li>
+            <p>To start, add the <code>spring-boot-starter-security</code> dependency. This automatically triggers the security filter chain.</p>
+            <ul>
+              <li>Maven:</li>
+              <script src="https://gist.github.com/pushkar-90/1152ebddedca908c0c5a9070e6927b4b.js"></script>
+            </ul>
+            <li><strong>Default Security Behavior</strong></li>
+            <p>Once the dependency is added, Spring Boot:</p>
+            <ul>
+              <li>Generates a default user with the username <code>user</code>.</li>
+              <li>Prints a random password to the console at startup.</li>
+              <li>Protects all URLs; any request will result in a 401 Unauthorized or a redirect to a login page.</li>
+              <li>Enables <strong>CSRF</strong> (Cross-Site Request Forgery) protection and <strong>Security Headers</strong> (like XSS protection).</li>
+            </ul>
+            <hr>
+            <li><strong>Custom Configuration</strong></li>
+            <p>To customize security (e.g., defining which URLs are public vs. private), you create a configuration class and define a <code>SecurityFilterChain</code> bean.</p>
+            <h5>Example Configuration:</h5>
+            <script src="https://gist.github.com/pushkar-90/b56e9cb764b4e9f4f06918231983b551.js"></script>
+            <li><strong>User Authentication Strategies</strong></li>
+            <p>You can define how users are authenticated using different beans:</p>
+            <ul>
+              <li><strong>In-Memory:</strong> Using <code>InMemoryUserDetailsManager</code> for simple testing.</li>
+              <li><strong>Database (JPA):</strong> Implementing the <code>UserDetailsService</code> interface to load user data from a database.</li>
+              <li><strong>OAuth2/JWT:</strong> Using <code>spring-boot-starter-oauth2-resource-server</code> for modern token-based security.</li>
+            </ul>
+            <hr>
+            <h5>Comparison of Authentication Methods</h5>
+            <div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col" style="width: 20%;">Method</th>
+        <th scope="col">Use Case</th>
+        <th scope="col">Implementation Complexity</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Basic Auth</th>
+        <td>Simple internal tools / APIs.</td>
+        <td>Low (Default).</td>
+      </tr>
+      <tr>
+        <th scope="row">Form Login</th>
+        <td>Traditional Web Apps (browser).</td>
+        <td>Low.</td>
+      </tr>
+      <tr>
+        <th scope="row">JWT (Tokens)</th>
+        <td>Stateless Microservices / SPAs.</td>
+        <td>High (Requires Token logic).</td>
+      </tr>
+      <tr>
+        <th scope="row">OAuth2 / OIDC</th>
+        <td>Social Login (Google/GitHub) / SSO.</td>
+        <td>Medium (Standardized).</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+          </ol>
+        </div>
+      </div>
+    </div> 
+    <!-- Q27 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentySeven">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentySeven">
+           What is OAuth2 and JWT support in Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseTwentySeven" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <h5>
+           Overview
+          </h5>
+           <p>
+           In modern Spring Boot applications, <strong>OAuth2</strong> is the industry-standard protocol for <strong>authorization</strong>, while <strong>JWT (JSON Web Token)</strong> is the format used to represent claims between two parties. Spring Boot provides seamless integration for these through the <code>spring-boot-starter-oauth2-resource-server</code> and <code>spring-boot-starter-oauth2-client dependencies</code>.
+          </p>
+          <hr>
+          <ol>
+            <li><strong>OAuth2 Roles in Spring Boot</strong></li>
+            <p>Spring Boot allows you to implement different parts of the OAuth2 ecosystem:</p>
+            <ul>
+              <li><strong>Resource Server:</strong> The application that hosts the protected data (API). It validates incoming JWTs to grant access.</li>
+              <li><strong>Client:</strong> The application that requests access to the user's account (e.g., a "Login with Google" button).</li>
+              <li><strong>Authorization Server:</strong> The server that issues the tokens (e.g., Okta, Keycloak, or Auth0).</li>
+            </ul>
+            <li><strong>JWT (JSON Web Token) Support</strong></li>
+            <p>JWTs are stateless, meaning the server doesn't need to store session data. A JWT consists of three parts: <strong>Header, Payload</strong> (Claims), and <strong>Signature</strong>.</p>
+            <ul>
+              <li><strong>Self-Contained:</strong> The token contains all the necessary user information (roles, username, expiration).</li>
+              <li><strong>Verification:</strong> Spring Boot uses a <strong>Public Key</strong> (provided by the Authorization Server) to verify that the token's signature is valid and hasn't been tampered with.</li>
+            </ul>
+            <hr>
+            <li><strong>Implementation and Configuration</strong></li>
+            <p>To configure a Spring Boot app as a <strong>Resource Server</strong> using JWT, you define the Issuer URI in your properties file:</p>
+            <h5><code>application.yml</code></h5>
+            <script src="https://gist.github.com/pushkar-90/5c2e421b39aaffd0d8d165dee4f3be68.js"></script>
+            <p><strong>Security Configuration:</strong> You must configure the <code>SecurityFilterChain</code> to enable JWT validation.</p>
+            <script src="https://gist.github.com/pushkar-90/50184540c9e818a2d51797ad269b0c43.js"></script>
+            <li><strong>Key Differences</strong></li>
+            <div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col" style="width: 20%;">Feature</th>
+        <th scope="col">OAuth2</th>
+        <th scope="col">JWT</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Type</th>
+        <td>A framework/protocol for authorization.</td>
+        <td>A data format/token standard.</td>
+      </tr>
+      <tr>
+        <th scope="row">Purpose</th>
+        <td>To define <em>how</em> access is granted.</td>
+        <td>To define <em>what</em> the access credentials look like.</td>
+      </tr>
+      <tr>
+        <th scope="row">Storage</th>
+        <td>Often requires a database for session/tokens.</td>
+        <td>Stateless (no server-side storage required).</td>
+      </tr>
+      <tr>
+        <th scope="row">Usage</th>
+        <td>Used to coordinate between User, Client, and Server.</td>
+        <td>Used as the actual "key" passed in HTTP headers.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+          </ol>
+        </div>
+      </div>
+    </div> 
+    <!-- Q28 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyEight">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyEight">
+           How can you secure your REST API endpoints?
+        </button>
+      </h2>
+      <div id="collapseTwentyEight" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <p>
+           To secure REST API endpoints in Spring Boot, you must implement multiple layers of protection, ranging from authentication to transport-level security.
+          </p>
+          <ol>
+            <li><strong>Authentication and Authorization</strong></li>
+            <p>This is the first line of defense, ensuring you know who the user is and what they are allowed to do.</p>
+            <ul>
+              <li><strong>Stateless Authentication (JWT):</strong> For REST APIs, use JSON Web Tokens instead of sessions. This ensures the server doesn't have to store state, making it scalable.:</li>
+              <li><strong>Role-Based Access Control (RBAC):</strong> Use <code>@PreAuthorize</code> or <code>requestMatchers</code> to restrict specific endpoints to specific roles (e.g., <code>ADMIN</code>, <code>USER</code>).</li>
+            </ul>
+              <li><strong>Transport Layer Security (TLS/SSL)</strong></li>
+              <ul>
+                <li><strong>HTTPS:</strong> Always serve your API over HTTPS to encrypt data in transit, preventing Man-in-the-Middle (MITM) attacks.</li>
+                <li><strong>HSTS:</strong> Enable HTTP Strict Transport Security to force browsers to use secure connections.</li>
+              </ul>
+              <li><strong>Common Attack Protections</strong></li>
+              <p>Spring Security provides built-in protection for several common vulnerabilities:</p>
+              <ul>
+                <li><strong>CORS (Cross-Origin Resource Sharing):</strong> Define which domains are allowed to access your API. Restrict this to your frontend's domain rather than using a wildcard (<code>*</code>).</li>
+                <li><strong>CSRF (Cross-Site Request Forgery):</strong> Generally disabled for stateless REST APIs using JWT, but critical if your API uses session cookies.</li>
+                <li><strong>Input Validation:</strong> Use <code>@Valid</code> and JSR-303 annotations (e.g., <code>@NotNull</code>, <code>@Size</code>) to prevent SQL injection and cross-site scripting (XSS) via malicious payloads.</li>
+              </ul>
+              <li><strong>Rate Limiting and Throttling</strong></li>
+              <p>To prevent Denial of Service (DoS) attacks or API abuse:</p>
+              <ul>
+                <li><strong>Bucket4j:</strong> A common Java library used with Spring Boot to limit the number of requests a user can make in a specific timeframe.</li>
+                <li><strong>API Gateway:</strong> In a microservices architecture, handle rate limiting at the Gateway level (e.g., Spring Cloud Gateway).</li>
+              </ul>
+              <hr>
+              <h5>Security Best Practices Comparison</h5>
+              <div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Security Feature</th>
+        <th scope="col">Purpose</th>
+        <th scope="col">Implementation Tool</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Authentication</th>
+        <td>Verifies user identity.</td>
+        <td>OAuth2 / JWT</td>
+      </tr>
+      <tr>
+        <th scope="row">Authorization</th>
+        <td>Checks permissions.</td>
+        <td><code>@PreAuthorize("hasRole('ADMIN')")</code></td>
+      </tr>
+      <tr>
+        <th scope="row">Data Integrity</th>
+        <td>Prevents tampering.</td>
+        <td>Digital Signatures (JWT)</td>
+      </tr>
+      <tr>
+        <th scope="row">Availability</th>
+        <td>Prevents service outages.</td>
+        <td>Rate Limiting / Throttling</td>
+      </tr>
+      <tr>
+        <th scope="row">Audit</th>
+        <td>Tracks access and changes.</td>
+        <td>Spring Data Envers / Actuator</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+          </ol>
+        </div>
+      </div>
+    </div> 
+    <!-- Q29 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwentyNine">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwentyNine">
+           What is the Spring Boot Actuator and what are its most common endpoints?
+        </button>
+      </h2>
+      <div id="collapseTwentyNine" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           <strong>Spring Boot Actuator</strong> is a sub-project of Spring Boot that provides production-ready features to help you monitor and manage your application. It uses HTTP endpoints or JMX beans to expose operational information about the running application’s health, metrics, and state.
+          </p>
+          <h5>Commonly Used Endpoints</h5>
+          <p>By default, only <code>/health</code> is exposed over HTTP for security reasons. Other endpoints must be enabled in your configuration.</p>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col" style="width: 30%;">Endpoint</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><code>/actuator/health</code></th>
+        <td>Shows application health information (UP, DOWN, or OUT_OF_SERVICE).</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/metrics</code></th>
+        <td>Shows various metrics (JVM memory, CPU usage, HTTP request counts).</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/env</code></th>
+        <td>Exposes properties from Spring's <code>Environment</code> (config sources).</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/loggers</code></th>
+        <td>Allows you to view and <strong>change</strong> logging levels at runtime without restarting.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/info</code></th>
+        <td>Displays arbitrary application information (e.g., build version, git commit).</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/beans</code></th>
+        <td>Returns a complete list of all Spring beans initialized in the Application Context.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/mappings</code></th>
+        <td>Displays a collated list of all <code>@RequestMapping</code> paths and their controllers.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>/actuator/threaddump</code></th>
+        <td>Performs a thread dump for diagnosing performance bottlenecks or deadlocks.</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5>Configuration and Security</h5>
+  <p>To expose endpoints via HTTP, you must configure them in your properties file. It is a critical best practice to secure these endpoints using Spring Security, as they expose sensitive internal data.</p>
+  <h5>Example <code>application.yml</code>:</h5>
+  <script src="https://gist.github.com/pushkar-90/c04ad9909a9aa45f0774e40b550bce75.js"></script>
+  <h5>Custom Health Indicators</h5>
+  <p>You can create your own health checks by implementing the <code>HealthIndicator</code> interface. This is useful for monitoring specific business logic or custom downstream service dependencies.</p>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q30 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirty">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirty">
+           How do you create a Custom Health Indicator for Actuator?
+        </button>
+      </h2>
+      <div id="collapseThirty" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <p>
+           To create a <strong>Custom Health Indicator</strong>, you implement the <code>HealthIndicator</code> interface or extend the <code>AbstractHealthIndicator</code> class. This allows you to integrate specific business logic or external system checks into the standard <code>/actuator/health</code> endpoint.
+          </p>
+          <hr>
+          <h5>Implementation Steps</h5>
+          <ol>
+            <li><strong>Implement the Interface:</strong> Define a class and implement the <code>health()</code> method.</li>
+            <li><strong>Register as a Bean:</strong> Annotate the class with <code>@Component</code> so Spring Boot's Actuator can discover it.</li>
+            <li><strong>Return a Health Object:</strong> Use the <code>Health</code> builder to return a status (<code>UP</code>, <code>DOWN</code>, <code>OUT_OF_SERVICE</code>, or <code>UNKNOWN</code>) along with optional details.</li>
+          </ol>
+            <br>
+            <h5>Code Example</h5>
+            <p>In this example, we check if a specific external service or internal file system is accessible.</p>
+            <script src="https://gist.github.com/pushkar-90/a34b4d551c0956c708ebf32f4339c93d.js"></script>
+          <hr>
+          <h5>Key Components of the Health Response</h5>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Component</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="fw-bold">Status</td>
+        <td>
+          The primary state (e.g., <span class="badge bg-secondary">UP</span> or <span class="badge bg-secondary">DOWN</span>).
+        </td>
+      </tr>
+      <tr>
+        <td class="fw-bold">Details</td>
+        <td>Key-value pairs providing context (e.g., free disk space, DB version).</td>
+      </tr>
+      <tr>
+        <td class="fw-bold">Aggregate Health</td>
+        <td>
+          If any single indicator is <span class="badge bg-secondary">DOWN</span>, the overall <code>/health</code> status becomes <span class="badge bg-secondary">DOWN</span>.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+        <h5>Advanced: Reactive Health Indicators</h5>
+        <p>If you are using <strong>Spring WebFlux</strong>, you should implement the <code>ReactiveHealthIndicator</code> interface. This ensures that the health check does not block the event loop, returning a <code>Mono<Health></code>instead of a plain <code>Health</code> object.</p>
+          <br>
+          <h5>Visibility Configuration</h5>
+          <p>By default, the details of your custom health indicator might be hidden. To see the custom details you added with <code>.withDetail()</code>, ensure your configuration allows it:</p>
+          <h5><code>application.properties</code></h5>
+          <script src="https://gist.github.com/pushkar-90/2dc09ca268d35cc9c17a949c373ac787.js"></script>
+    </div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q31 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyOne">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyOne">
+           What is Micrometer and how does it help in monitoring metrics?
+        </button>
+      </h2>
+      <div id="collapseThirtyOne" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           <strong>Micrometer</strong> is an open-source instrumentation library that acts as a <strong>facade</strong> (like SLF4J, but for metrics). It allows you to instrument your application code with dimensional metrics once, and then export those metrics to various monitoring systems without changing your code.
+          </p>
+          <p>
+            In the Spring Boot ecosystem, Micrometer is the default metrics-collection engine used by <strong>Spring Boot Actuator.</strong>
+          </p>
+          <hr>
+          <h5>Core Functionality</h5>
+          <p>Micrometer serves as the "middleman" between your application and your monitoring backend.</p>
+          <ul>
+            <li><strong>Vendor-Neutral API:</strong> It provides a consistent interface to record timers, counters, and gauges.</li>
+            <li><strong>Meter Registry:</strong> Each monitoring system has a specific <code>MeterRegistry</code> implementation (e.g., <code>PrometheusMeterRegistry</code>, <code>DatadogMeterRegistry</code>).</li>
+            <li><strong>Dimensionality:</strong> It supports <strong>tags</strong> (key-value pairs), allowing you to drill down into metrics (e.g., viewing HTTP requests filtered by <code>status_code</code> or <code>uri</code>).</li>
+          </ul>
+          <hr>
+          <h5>Key Concepts: Meter Types</h5>
+          <p>Micrometer provides several "Meters" to track different types of data:</p>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Meter Type</th>
+        <th scope="col">Description</th>
+        <th scope="col">Use Case</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Counter</th>
+        <td>A value that only increases (or resets to zero).</td>
+        <td>Number of HTTP requests, tasks completed, or errors.</td>
+      </tr>
+      <tr>
+        <th scope="row">Timer</th>
+        <td>Measures short-duration latencies and counts.</td>
+        <td>Measuring how long a database query or API call takes.</td>
+      </tr>
+      <tr>
+        <th scope="row">Gauge</th>
+        <td>A value that can go up and down (a "snapshot").</td>
+        <td>Current memory usage, thread count, or queue size.</td>
+      </tr>
+      <tr>
+        <th scope="row">Distribution Summary</th>
+        <td>Tracks the distribution of events (not necessarily time).</td>
+        <td>Size of payloads or number of items in a shopping cart.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h5>Integration with Spring Boot</h5>
+<p>To monitor your application with a specific tool (e.g., Prometheus), you simply add the corresponding Micrometer dependency.</p>
+<ol>
+  <li><strong>Dependency (Example for Prometheus):</strong></li>
+  <script src="https://gist.github.com/pushkar-90/9e5072fd987f3aa457c3e4ed061cf1d7.js"></script>
+  <li><strong>Automatic Exposure:</strong> Spring Boot automatically configures a <code>/actuator/prometheus</code> endpoint that formats all collected metrics into a format Prometheus can scrape.</li>
+</ol>
+<h5>Why Use Micrometer?</h5>
+<ul>
+  <li><strong>Portability:</strong> If you decide to switch from Prometheus to New Relic, you only change a dependency, not your business logic.</li>
+  <li><strong>Rich Ecosystem:</strong> It includes "binders" that automatically collect metrics for JVM, Hibernate, Kafka, and the OS.</li>
+  <li><strong>Low Overhead:</strong> It is designed to be highly efficient, ensuring that gathering metrics doesn't significantly impact application performance.</li>
+</ul>
+        </div>
+      </div>
+    </div> 
+     <!-- Q32 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyTwo">
+           What are Virtual Threads (Project Loom) and how does Spring Boot 4.0 leverage them?
+        </button>
+      </h2>
+      <div id="collapseThirtyTwo" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           <strong>Virtual Threads</strong>, introduced as a stable feature in <strong>Java 21</strong> (Project Loom), are lightweight threads that significantly reduce the effort of writing, maintaining, and observing high-throughput concurrent applications. Unlike traditional Platform Threads, which are mapped 1:1 to Operating System (OS) threads, virtual threads are managed by the Java Virtual Machine (JVM).
+          <p>
+           While your question mentions <strong>Spring Boot 4.0</strong>, it is important to note that full, first-class support for virtual threads actually began in <strong>Spring Boot 3.2.</strong> Spring Boot 4.0 (the next major generation) is expected to build upon this by potentially making virtual threads the default concurrency model.
+          </p>
+          <hr>
+          <h5>Platform Threads vs. Virtual Threads</h5>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Platform Threads (Traditional)</th>
+        <th scope="col">Virtual Threads (Project Loom)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Mapping</th>
+        <td>1:1 with OS threads.</td>
+        <td>Many-to-one (M:N) with carrier threads.</td>
+      </tr>
+      <tr>
+        <th scope="row">Resource Cost</th>
+        <td>Expensive (approx. 1MB per thread).</td>
+        <td>Very cheap (approx. a few hundred bytes).</td>
+      </tr>
+      <tr>
+        <th scope="row">Creation Limit</th>
+        <td>Thousands (limited by OS memory).</td>
+        <td>Millions (limited by heap memory).</td>
+      </tr>
+      <tr>
+        <th scope="row">Blocking</th>
+        <td>Blocks the OS thread (wasteful).</td>
+        <td>"Parks" the virtual thread; releases carrier thread.</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>How Spring Boot Leverages Virtual Threads</h5>
+  <p>In a traditional Spring Boot (MVC) application, the server uses a "thread-per-request" model. With platform threads, a slow database call blocks an expensive OS thread. With virtual threads enabled:</p>
+  <ul>
+    <li><strong>Tomcat/Jetty Integration:</strong> Spring Boot configures the underlying web server to use a <code>VirtualThreadExecutor</code>. Each incoming HTTP request is handled by a new virtual thread.</li>
+    <li><strong>Non-Blocking Logic without Complexity:</strong> You can write simple, imperative code (like Spring MVC) that performs as efficiently as complex reactive code (WebFlux).</li>
+    <li><strong>Task Execution:</strong> Annotations like <code>@Async</code> and scheduled tasks can be configured to run on virtual threads automatically.</li>
+  </ul>
+  <br>
+  <h5>Enabling Virtual Threads</h5>
+  <p>As of Spring Boot 3.2+, you don't need complex bean definitions. You can enable them with a single property:</p>
+  <h5><code>application.properties</code></h5>
+  <script src="https://gist.github.com/pushkar-90/52ddab2841bc930fc83d9bf258548fb6.js"></script>
+  <h5>Why it Matters for Spring Boot 4.0</h5>
+  <p>As we look toward <strong>Spring Boot 4.0</strong>, the framework is moving toward a <strong>"Virtual-Thread-First"</strong> approach. This means:</p>
+  <ul>
+    <li><strong>Scalability:</strong> Applications can handle massive traffic spikes with much lower memory footprints.</li>
+    <li><strong>Simplified Programming:</strong> The need for reactive programming (WebFlux) may decrease for many standard use cases, as virtual threads solve the "blocking I/O" problem without the overhead of Flux/Mono.</li>
+  </ul>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q33 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyThree">
+           How do you enable Virtual Threads in your application?
+        </button>
+      </h2>
+      <div id="collapseThirtyThree" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+           <p>
+           To enable <strong>Virtual Threads</strong> in a Spring Boot application, you primarily need to ensure you are running on a compatible environment and then toggle a simple configuration property.
+          </p>
+          <br>
+          <h5>Prerequisites</h5>
+          <p>Before enabling the feature, ensure your environment meets these minimum requirements:</p>
+          <ul>
+            <li><strong>Java Version:</strong> Java 21 or higher (Loom is not available in earlier LTS versions).</li>
+            <li><strong>Spring Boot Version:</strong> Spring Boot 3.2 or higher.</li>
+          </ul>
+          <hr>
+          <ol>
+            <li><strong>The Configuration Property</strong></li>
+            <p>Starting with Spring Boot 3.2, you do not need to manually define executors or bean overrides. You can enable virtual threads globally for the web server (Tomcat, Jetty, or Undertow) and for asynchronous task execution by adding this to your configuration:</p>
+            <h5><code>application.properties</code></h5>
+            <script src="https://gist.github.com/pushkar-90/33c8db8fbc3f5709862652e7a4f92a71.js"></script>
+            <h5><code>application.yml</code></h5>
+            <script src="https://gist.github.com/pushkar-90/32ca358e784c70883c26785d9cb238d1.js"></script>
+            <hr>
+            <li><strong> What This Property Changes Automatically</strong></li>
+            <p>When this property is set to <code>true</code>, Spring Boot auto-configures the following:</p>
+            <ul>
+              <li><strong>Tomcat/Jetty:</strong> The web server uses a virtual thread for every incoming HTTP request instead of a pool of platform threads.</li>
+              <li><strong>@Async Methods:</strong> Methods annotated with <code>@Async</code> will run on virtual threads.</li>
+              <li><strong>Task Execution:</strong> The <code>applicationTaskExecutor</code> bean is configured to use virtual threads.</li>
+              <li><strong>Scheduled Tasks:</strong> The <code>TaskScheduler</code> will utilize virtual threads for <code>@Scheduled</code> tasks.</li>
+            </ul>
+            <hr>
+            <li>Manual Configuration (Advanced)</li>
+            <p>If you are using a version of Spring earlier than 3.2 (but still on Java 21) or need a specific executor for a custom task, you can define a bean manually:</p>
+            <script src="https://gist.github.com/pushkar-90/ff6ef093285831e4799cd0842a0cd7c3.js"></script>
+            <hr>
+            <h5>Impact Analysis</h5>
+            <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Platform Threads (Traditional)</th>
+        <th scope="col">Virtual Threads (Project Loom)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Mapping</th>
+        <td>1:1 with OS threads.</td>
+        <td>Many-to-one (M:N) with carrier threads.</td>
+      </tr>
+      <tr>
+        <th scope="row">Resource Cost</th>
+        <td>Expensive (approx. 1MB per thread).</td>
+        <td>Very cheap (approx. a few hundred bytes).</td>
+      </tr>
+      <tr>
+        <th scope="row">Creation Limit</th>
+        <td>Thousands (limited by OS memory).</td>
+        <td>Millions (limited by heap memory).</td>
+      </tr>
+      <tr>
+        <th scope="row">Blocking / I/O Blocking</th>
+        <td>Blocks the OS thread (wasteful); requires more memory.</td>
+        <td>"Parks" the virtual thread; negligible resource cost.</td>
+      </tr>
+      <tr>
+        <th scope="row">Max Concurrent Requests</th>
+        <td>Limited by the thread pool size (default 200).</td>
+        <td>Limited only by CPU and heap memory (thousands+).</td>
+      </tr>
+      <tr>
+        <th scope="row">Memory Usage</th>
+        <td>High (~1MB per thread stack).</td>
+        <td>Very low (bytes to kilobytes per stack).</td>
+      </tr>
+      <tr>
+        <th scope="row">Programming Style</th>
+        <td>Requires Reactive (WebFlux) for high scale.</td>
+        <td>Uses simple Imperative (MVC) for high scale.</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5>A Note on "Pinning"</h5>
+  <p>While virtual threads are powerful, you should avoid <strong>synchronized</strong> blocks or native calls that take a long time. These can "pin" the virtual thread to its carrier thread, preventing the JVM from switching it out and effectively turning it back into a blocking platform thread. Use <code>ReentrantLock</code> instead of <code>synchronized</code> where possible.</p>
+</div>
+          </ol>
+          
+        </div>
+      </div>
+    </div> 
+    <!-- Q34 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyFour">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyFour">
+           What is GraalVM Native Image support and how does it improve startup time?
+        </button>
+      </h2>
+      <div id="collapseThirtyFour" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           <strong>GraalVM Native Image</strong> is a technology that compiles Java applications ahead-of-time (AOT) into a standalone executable (a native binary). Unlike a standard JVM application that runs on a Java Runtime Environment (JRE) and compiles code at runtime (JIT), a Native Image includes the application classes, dependencies, and a specialized "Substrate VM" runtime all in one file.
+          </p>
+          <hr>
+          <h5>How It Improves Startup Time</h5>
+          <p>The dramatic improvement in startup performance is driven by three primary factors:</p>
+          <ul>
+            <li><strong>Ahead-of-Time (AOT) Compilation:</strong> Most of the heavy lifting (class loading, linking, and initializing) happens at build time. When you start the app, the machine code is ready to execute immediately.</li>
+            <li><strong>Static Analysis:</strong> During the build, GraalVM performs a "reachability analysis" to find and include only the code that is actually reachable. This results in a much smaller memory footprint.</li>
+            <li><strong>No JIT Overhead:</strong> In a standard JVM, the first few minutes are spent "warming up" while the Just-In-Time (JIT) compiler optimizes the code. Native images start at peak performance immediately.</li>
+          </ul>
+          <hr>
+          <h5>Performance Comparison</h5>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Metric</th>
+        <th scope="col">Standard JVM (Spring Boot)</th>
+        <th scope="col">GraalVM Native Image</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Startup Time</th>
+        <td>Seconds (e.g., 2–5s)</td>
+        <td>Milliseconds (e.g., &lt; 100ms)</td>
+      </tr>
+      <tr>
+        <th scope="row">Memory (RSS)</th>
+        <td>High (e.g., 250MB+)</td>
+        <td>Low (e.g., 30MB - 50MB)</td>
+      </tr>
+      <tr>
+        <th scope="row">Executable Size</th>
+        <td>Small (.jar) + JRE (~200MB)</td>
+        <td>Larger (~70MB standalone binary)</td>
+      </tr>
+      <tr>
+        <th scope="row">Peak Throughput</th>
+        <td>Very High (JIT optimizations)</td>
+        <td>Slightly lower than tuned JIT</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>Use Cases</h5>
+  <p>Native Images are specifically beneficial for:</p>
+  <ul>
+    <li><strong>Serverless/Function-as-a-Service (FaaS):</strong> Ideal for AWS Lambda or Google Cloud Functions where "Cold Start" times are critical.</li>
+    <li><strong>Microservices in Kubernetes:</strong> Allows for rapid scaling and lower resource costs (packing more containers onto a single node).</li>
+    <li><strong>CLI Tools:</strong> Provides the instant-on experience expected of command-line utilities.</li>
+  </ul>
+  <h5>Trade-offs and Challenges</h5>
+  <ol>
+    <li><strong>Build Time:</strong> Compiling a native image is resource-intensive and can take several minutes.</li>
+    <li><strong>Reflection & Proxies:</strong> Since GraalVM needs to know everything at build time, dynamic features like Reflection, Dynamic Proxies, and JNI require extra configuration (hints).</li>
+    <li><strong>No Warm-up:</strong> While it starts fast, it lacks the runtime profile-guided optimizations (PGO) that a JIT compiler uses to reach maximum throughput, unless using the Enterprise edition.</li>
+  </ol>
+  <br>
+  <h5>How to enable in Spring Boot</h5>
+  <p>Spring Boot 3.x provides native support out of the box. You can build a native image using the Maven or Gradle plugins:</p>
+  <script src="https://gist.github.com/pushkar-90/4938c37d3e400eebf1f041a58571515e.js"></script>
+</div>
+          
+        </div>
+      </div>
+    </div> 
+    <!-- Q35 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyFive">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyFive">
+           What is the purpose of the spring-boot-starter-ai for Generative AI integration? 
+        </button>
+      </h2>
+      <div id="collapseThirtyFive" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           The <code>spring-boot-starter-ai</code> (part of the <strong>Spring AI</strong> project) is a foundational dependency designed to streamline the integration of Artificial Intelligence and Large Language Models (LLMs) into Spring applications. It applies the familiar Spring philosophy of <strong>portability</strong> and dependency injection to the world of AI, allowing developers to switch between different AI providers (like OpenAI, Azure, or local models) with minimal code changes.
+          </p>
+          <hr>
+          <h5>Core Capabilities</h5>
+          <p>Spring AI provides a standardized API for interacting with various AI models. Key features include:</p>
+          <ul>
+            <li><strong>Model Agnostic API:</strong> Use a single interface (ChatClient or EmbeddingClient) to interact with different providers like OpenAI, Anthropic (Claude), Google Vertex AI (Gemini), and Meta (Llama).</li>
+            <li><strong>Prompt Management:</strong> Tools to manage complex prompts using templates, ensuring consistent input formatting.</li>
+            <li><strong>Structured Outputs:</strong> Automatically maps AI-generated JSON responses directly into Java POJOs (Plain Old Java Objects).</li>
+            <li><strong>RAG (Retrieval-Augmented Generation):</strong> Built-in support for connecting to Vector Databases (like Pinecone, Milvus, or Weaviate) to provide the AI with private, custom data.</li>
+          </ul>
+          <hr>
+          <h5>Comparison: Traditional vs. Spring AI Integration</h5>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Manual API Integration</th>
+        <th scope="col">Spring Boot Starter AI</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Vendor Lock-in</th>
+        <td>High (using proprietary SDKs).</td>
+        <td>Low (swappable via configuration).</td>
+      </tr>
+      <tr>
+        <th scope="row">Boilerplate</th>
+        <td>Extensive (manual HTTP clients).</td>
+        <td>Minimal (uses Auto-configuration).</td>
+      </tr>
+      <tr>
+        <th scope="row">Data Parsing</th>
+        <td>Manual JSON deserialization.</td>
+        <td>Automatic Mapping to Java Objects.</td>
+      </tr>
+      <tr>
+        <th scope="row">Observability</th>
+        <td>Requires custom logging.</td>
+        <td>Integrates with Actuator and Micrometer.</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>Implementation Example</h5>
+  <p>To use it, you add the starter and inject the <code>ChatClient</code>.</p>
+  <ol>
+    <li><strong>Dependency:</strong></li>
+    <script src="https://gist.github.com/pushkar-90/1112b94eec170747cd3818256fd164e7.js"></script>
+    <li><strong> Usage in a Service:</strong></li>
+    <script src="https://gist.github.com/pushkar-90/6c60dbedf078be150eaa68f68b133578.js"></script>
+  </ol>
+  <hr>
+  <h5>Key Components within the Starter</h5>
+  <ul>
+    <li><strong>Chat Models:</strong> For conversational AI and text generation.</li>
+    <li><strong>Embedding Models:</strong> For converting text into numerical vectors for search and similarity.</li>
+    <li>Image Models: Integration with DALL-E or Midjourney for text-to-image generation.</li>
+    <li><strong>Vector Stores:</strong> Abstractions to store and query high-dimensional data efficiently. </li>
+  </ul>
+</div>
+          
+        </div>
+      </div>
+    </div> 
+    <!-- Q36 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtySix">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtySix">
+           How does Spring Boot 4.0 handle Observation and Distributed Tracing?
+        </button>
+      </h2>
+      <div id="collapseThirtySix" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           In <strong>Spring Boot 3.x</strong> and moving into <strong>Spring Boot 4.0</strong>, the framework has moved away from the legacy Spring Cloud Sleuth in favor of <strong>Micrometer Observation.</strong> This API provides a single, unified way to instrument your application for both <strong>Metrics</strong> (numbers) and <strong>Tracing</strong> (spans/IDs).
+          </p>
+          <p>The philosophy is "Instrument Once, Observe Everywhere." When you instrument a piece of code, Spring automatically handles the recording of metrics and the creation of trace spans simultaneously.</p>
+          <hr>
+          <h5>Key Concepts in Distributed Tracing</h5>
+          <p>To understand the 4.0 approach, it is essential to distinguish between the two pillars of observability:</p>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Term</th>
+        <th scope="col">Description</th>
+        <th scope="col">Role in Observation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Trace</th>
+        <td>The complete journey of a request as it moves through multiple microservices.</td>
+        <td>Provides the "Big Picture" of a request's path.</td>
+      </tr>
+      <tr>
+        <th scope="row">Span</th>
+        <td>A single unit of work within a trace (e.g., a specific method call or DB query).</td>
+        <td>Provides the "Granular Detail" of a specific step.</td>
+      </tr>
+      <tr>
+        <th scope="row">Baggage</th>
+        <td>Key-value pairs propagated across service boundaries.</td>
+        <td>Useful for passing metadata like <code>tenant-id</code>.</td>
+      </tr>
+      <tr>
+        <th scope="row">Observation</th>
+        <td>A wrapper around a block of code that emits both metrics and traces.</td>
+        <td>The core API used in Spring Boot 4.0.</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <ol>
+    <li><strong>Unified Observation API</strong></li>
+    <p>Instead of using separate APIs for timers (metrics) and spans (tracing), you use the <code>Observation</code> class.</p>
+    <script src="https://gist.github.com/pushkar-90/9c1cd8398be738b7840256c9bdcfecc7.js"></script>
+    <li><strong>Automatic Propagation (W3C Trace Context)</strong></li>
+    <p>Spring Boot 4.0 defaults to the <strong>W3C Trace Context</strong> standard for propagating trace information across network boundaries (e.g., from Service A to Service B). This ensures interoperability with other frameworks and languages.</p>
+    <li><strong> Integration with OTLP</strong></li>
+    <p>The industry is standardizing on <strong>OpenTelemetry (OTLP).</strong> Spring Boot 4.0 simplifies the export of your data to backends like Zipkin, Jaeger, or Grafana Tempo by providing native OTLP exporters.</p>
+    <h5><code>application.properties</code> Example:</h5>
+    <script src="https://gist.github.com/pushkar-90/e02cf4b193b55643edb380e0eb87c12d.js"></script>
+    <hr>
+    <h5>Evolution: Sleuth vs. Micrometer Tracing</h5>
+    <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Spring Cloud Sleuth (Legacy)</th>
+        <th scope="col">Micrometer Tracing (Spring Boot 3/4)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Dependency</th>
+        <td><code>spring-cloud-starter-sleuth</code></td>
+        <td><code>micrometer-tracing-bridge-otel</code> (or Brave)</td>
+      </tr>
+      <tr>
+        <th scope="row">Logic</th>
+        <td>Manual span management.</td>
+        <td>Automated through the Observation API.</td>
+      </tr>
+      <tr>
+        <th scope="row">Flexibility</th>
+        <td>Tied heavily to Spring Cloud.</td>
+        <td>Decoupled; can be used in any Java app.</td>
+      </tr>
+      <tr>
+        <th scope="row">Standard</th>
+        <td>Proprietary B3 headers.</td>
+        <td>W3C Trace Context (standard).</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>Summary of Benefits</h5>
+  <ul>
+    <li><strong>Reduced Overhead:</strong> Running one instrumentation logic for both metrics and traces saves CPU cycles.</li>
+    <li><strong>Consistency:</strong> Your metrics (e.g., request count) will perfectly align with your traces (e.g., which requests were slow).</li>
+    <li><strong>Future-Proof:</strong> Full alignment with the OpenTelemetry ecosystem.</li>
+  </ul>
+</div>
+  </ol>
+</div>
+
+        </div>
+      </div>
+    </div> 
+    <!-- Q37 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtySeven">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtySeven">
+           What is Spring Modulith and how does it help in building modular monoliths?
+        </button>
+      </h2>
+      <div id="collapseThirtySeven" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+          <strong>Spring Modulith</strong> is an opinionated framework designed to help developers build <strong>Modular Monoliths</strong>. It provides the tools to define, enforce, and test the boundaries between different functional parts of a single Spring Boot application.
+          </p>
+          <p>While a traditional "big ball of mud" monolith allows any class to call any other class, Spring Modulith ensures that modules remain decoupled, making it significantly easier to maintain the code or eventually split a module into a separate microservice.</p>
+          <hr>
+          <h5>Core Concepts</h5>
+          <ul>
+            <li><strong>Application Modules:</strong> In Spring Modulith, a "module" is a package located directly below the main application class's package.</li>
+            <li><strong>Encapsulation:</strong> By default, only the classes in the top-level package of a module are considered "public" (API) to other modules. All sub-packages are considered internal and inaccessible.</li>
+            <li><strong>Verification:</strong> It provides tests that fail if a developer tries to create an illegal dependency between modules (e.g., the Billing module trying to access internal classes of the Inventory module).</li>
+          </ul>
+          <hr>
+          <h5>Key Features</h5>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Module Detection</th>
+        <td>Automatically identifies modules based on your package convention.</td>
+      </tr>
+      <tr>
+        <th scope="row">Architectural Wire-tapping</th>
+        <td>Uses tests to verify that the code structure follows the defined module boundaries.</td>
+      </tr>
+      <tr>
+        <th scope="row">Document Generation</th>
+        <td>Automatically generates <strong>C4 or PlantUML diagrams</strong> based on your code's actual dependencies.</td>
+      </tr>
+      <tr>
+        <th scope="row">Event Publication Registry</th>
+        <td>Ensures that events sent between modules are persisted, guaranteeing that a module's failure doesn't lose data intended for another.</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>Managing Inter-Module Communication</h5>
+  <p>Spring Modulith encourages <strong>Asynchronous Events</strong> instead of direct method calls. This prevents "Tight Coupling."</p>
+  <ol>
+    <li><strong>Direct Call (Bad):</strong> Module A calls a method in Module B. If Module B is slow, Module A waits.</li>
+    <li><strong>Events (Good):</strong> Module A publishes a <code>OrderCompletedEvent.</code> Module B listens to it. Module A doesn't care if or when Module B processes it.</li>
+  </ol>
+  <hr>
+  <h5>Comparison: Traditional Monolith vs. Spring Modulith</h5>
+  <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Traditional Monolith</th>
+        <th scope="col">Spring Modulith</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Package Privacy</th>
+        <td>Often ignored; everything is <code>public</code>.</td>
+        <td>Strictly enforced via ArchUnit integration.</td>
+      </tr>
+      <tr>
+        <th scope="row">Dependency Graph</th>
+        <td>Can become a tangled "spaghetti" mess.</td>
+        <td>Clean, directed, and verified by tests.</td>
+      </tr>
+      <tr>
+        <th scope="row">Ease of Extraction</th>
+        <td>Very difficult to move to Microservices.</td>
+        <td>High; boundaries are already established.</td>
+      </tr>
+      <tr>
+        <th scope="row">Documentation</th>
+        <td>Usually outdated or manual.</td>
+        <td>Self-documenting via generated diagrams.</td>
+      </tr>
+    </tbody>
+  </table>
+  <br>
+  <h5>How to verify your structure</h5>
+  <p>You can add a simple test case to your project that verifies the entire architecture:</p>
+  <script src="https://gist.github.com/pushkar-90/415cf30a1e3b8a2c57f1bac3e68d9a25.js"></script>
+</div>
+</div>
+        </div>
+      </div>
+    </div> 
+     <!-- Q38 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyEight">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyEight">
+          What is the minimum Java version required for Spring Boot 4.0? (Answer: Java 17, but Java 21+ is recommended).
+        </button>
+      </h2>
+      <div id="collapseThirtyEight" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Official Requirements</h5>
+           <p>
+          As of the current roadmap for <strong>Spring Framework 7.0</strong> and <strong>Spring Boot 4.0</strong>, the baseline has been shifted upward to keep pace with modern Java features.
+          </p>
+          <ul>
+            <li><strong>Minimum Version: Java 17.</strong> This is the absolute baseline required to run the framework.</li>
+            <li><strong>Recommended Version: Java 21 or higher.</strong></li>
+          </ul>
+          <hr>
+          <h5>Why Java 21+ is Recommended</h5>
+          <p>While Java 17 is the minimum, the Spring team strongly advocates for Java 21 (and soon Java 25) because Spring Boot 4.0 is specifically optimized for features introduced in recent Long-Term Support (LTS) releases.</p>
+          <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Java 17 (Minimum)</th>
+        <th scope="col">Java 21 (Recommended)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Virtual Threads</th>
+        <td>Not Available.</td>
+        <td><strong>Full Support.</strong> Enables high-scale concurrency with simple code.</td>
+      </tr>
+      <tr>
+        <th scope="row">Scoped Values</th>
+        <td>Not Available.</td>
+        <td><strong>Preview/Full Support.</strong> Safer and more efficient than <code>ThreadLocal</code>.</td>
+      </tr>
+      <tr>
+        <th scope="row">Record Patterns</th>
+        <td>Basic support.</td>
+        <td><strong>Advanced Support.</strong> Allows for cleaner data processing in patterns.</td>
+      </tr>
+      <tr>
+        <th scope="row">Sequenced Collections</th>
+        <td>Not Available.</td>
+        <td><strong>Full Support.</strong> Provides a uniform API for collections with a defined order.</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>Key Compatibility Considerations</h5>
+  <ul>
+    <li><strong>Jakarta EE 10/11:</strong> Spring Boot 4.0 is aligned with the latest Jakarta EE specifications. Running on Java 21 ensures better compatibility with the modern <code>jakarta.*</code> namespace and underlying container optimizations.</li>
+    <li><strong>GraalVM Compatibility:</strong> If you plan on using <strong>Native Images</strong>, Java 21+ provides significantly better AOT (Ahead-of-Time) compilation results and reduced memory footprints compared to Java 17.</li>
+    <li><strong>Performance:</strong> Java 21 introduced improvements in Generational ZGC (Z Garbage Collector), which Spring Boot 4.0 can leverage to maintain sub-millisecond pauses in high-traffic applications.</li>
+  </ul>
+  <hr>
+  <h5>Summary of Version Dependencies</h5>
+  <ul>
+    <li><strong>Spring Boot 2.x:</strong> Java 8 (Minimum).</li>
+    <li><strong>Spring Boot 3.x:</strong> Java 17 (Minimum).</li>
+    <li><strong>Spring Boot 4.x:</strong> Java 17 (Minimum), but the internal engine is tuned for the Java 21+ runtime.</li>
+  </ul>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q39 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThirtyNine">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThirtyNine">
+          How do you package a Spring Boot application as an Executable JAR?
+        </button>
+      </h2>
+      <div id="collapseThirtyNine" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+          One of the most powerful features of Spring Boot is the <strong>Executable JAR</strong> (also known as a "Fat JAR"). Unlike traditional Java applications that require an external web server like Tomcat to be installed, a Spring Boot JAR contains all its dependencies and the embedded web server inside a single file.
+          </p>
+          <hr>
+          <ol>
+            <li><strong>The Packaging Process</strong></li>
+            <p>The packaging is handled by the <strong>Spring Boot Maven or Gradle Plugin.</strong> When you run the build command, the plugin repackages your compiled code and its libraries into a specific structure that the Spring Boot <code>JarLauncher</code> understands.</p>
+            <li><strong>Commands to Package</strong></li>
+            <p>Depending on your build tool, use the following commands in your terminal:</p>
+            <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Build Tool</th>
+        <th scope="col">Command</th>
+        <th scope="col">Output Location</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Maven</th>
+        <td><code>./mvnw clean package</code></td>
+        <td><code>target/*.jar</code></td>
+      </tr>
+      <tr>
+        <th scope="row">Gradle</th>
+        <td><code>./gradlew bootJar</code></td>
+        <td><code>build/libs/*.jar</code></td>
+      </tr>
+    </tbody>
+  </table>
+            </div>
+  <br>
+  <li><strong>How to Run the JAR</strong></li>
+  <p>Once the file is generated, you can run it on any machine that has the minimum required Java version installed (e.g., Java 17 for Spring Boot 3/4) using the standard Java command:</p>
+  <script src="https://gist.github.com/pushkar-90/c9604ec19ff62925cc025e69d03bcbc9.js"></script>
+  <br>
+  <li><strong>Internal Structure of a Fat JAR</strong></li>
+  <p>The executable JAR is not a standard JAR file. It uses a custom layout to allow nested JARs (dependencies) to be loaded:</p>
+  <ul>
+    <li><code>META-INF/MANIFEST.MF</code>: Contains the <code>Main-Class</code> (Spring Boot's <code>JarLauncher</code>) and the <code>Start-Class</code> (your <code>@SpringBootApplication</code> class).</li>
+    <li><code>BOOT-INF/classes/</code>: Your compiled application code and resource files.</li>
+    <li><code>BOOT-INF/lib/</code>: All your third-party dependencies (the "nested" JARs).</li>
+    <li><code>org/springframework/boot/loader/</code> The Spring Boot loader classes that enable the application to boot from a nested structure.</li>
+  </ul>
+  <hr>
+  <li><strong>Comparison: Executable JAR vs. Standard WAR</strong></li>
+  <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Executable JAR</th>
+        <th scope="col">Standard WAR</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Deployment</th>
+        <td>Standalone (<code>java -jar</code>).</td>
+        <td>Requires external Servlet Container (Tomcat/Wildfly).</td>
+      </tr>
+      <tr>
+        <th scope="row">Ease of Use</th>
+        <td>Extremely high; ideal for Cloud/Docker.</td>
+        <td>Moderate; requires server configuration.</td>
+      </tr>
+      <tr>
+        <th scope="row">Embedded Server</th>
+        <td>Included (Tomcat/Jetty/Undertow).</td>
+        <td>Excluded (uses the host server).</td>
+      </tr>
+      <tr>
+        <th scope="row">Microservices</th>
+        <td>Standard practice.</td>
+        <td>Rarely used in modern microservices.</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <br>
+  <li><strong>Production Best Practice: Layered JARs</strong></li>
+  <p>For Docker environments, you can enable <strong>Layered JARs</strong>. This breaks the JAR into layers (dependencies, spring-boot-loader, snapshot-dependencies, application) so that Docker can cache the layers that change less frequently, leading to faster image builds and smaller deployments.</p>
+  <h5><code>pom.xml</code> configuration:</h5>
+  <script src="https://gist.github.com/pushkar-90/a618001b131dae437d4cd017db084728.js"></script>
+          </ol>
+        </div>
+      </div>
+    </div> 
+    <!-- Q40 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingForty">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseForty">
+          What is the difference between a "Fat JAR" and a "Thin JAR"?
+        </button>
+      </h2>
+      <div id="collapseForty" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+          The terms <strong>"Fat JAR"</strong> and <strong>"Thin JAR"</strong> refer to how an application's dependencies (libraries like Spring, Hibernate, etc.) are packaged relative to the application's own compiled code.
+          <hr>
+          <ol>
+            <li><strong>Fat JAR (The Spring Boot Default)</strong></li>
+            <p>A <strong>Fat JAR</strong> (also known as an<Strong>Executable JAR</Strong> or <strong>Uber JAR</strong>) contains everything your application needs to run. It bundles the compiled bytecode, resources, and <strong>all third-party dependency JARs</strong> into a single archive.</p>
+            <ul>
+              <li><strong>Primary Advantage:</strong> Portability. You only need to move one file to a server, and it’s ready to run via <code>java -jar</code>.</li>
+              <li><strong>Embedded Server:</strong> It usually includes an embedded web server (like Tomcat).</li>
+            </ul>
+            <li><strong>Thin JAR</strong></li>
+            <p>A <strong>Thin JAR</strong> contains only the compiled bytecode and resources of your specific application. It does not include third-party dependencies. Instead, it relies on an external library folder or a local Maven/Gradle repository to provide the necessary dependencies at runtime.</p>
+            <ul>
+              <li><strong>Primary Advantage:</strong> Size. The file is very small (often just a few hundred KBs).</li>
+              <li><strong>Deployment:</strong> Requires a pre-configured environment where dependencies are already present or can be downloaded.</li>
+            </ul>
+            <hr>
+            <h5>Key Comparison</h5>
+            <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead>
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Fat JAR</th>
+        <th scope="col">Thin JAR</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">File Size</th>
+        <td>Large (e.g., 50MB – 200MB+).</td>
+        <td>Small (e.g., 100KB – 2MB).</td>
+      </tr>
+      <tr>
+        <th scope="row">Self-Contained</th>
+        <td>Yes. Includes all libraries.</td>
+        <td>No. Dependencies must be provided externally.</td>
+      </tr>
+      <tr>
+        <th scope="row">Ease of Deployment</th>
+        <td>High. Single file to copy.</td>
+        <td>Lower. Must manage dependencies separately.</td>
+      </tr>
+      <tr>
+        <th scope="row">Docker Efficiency</th>
+        <td>Lower (one big layer).</td>
+        <td>Higher (if layers are used correctly).</td>
+      </tr>
+      <tr>
+        <th scope="row">Cloud/Serverless</th>
+        <td>Standard for most deployments.</td>
+        <td>Useful for "Warm" environments like AWS Lambda.</td>
+      </tr>
+    </tbody>
+  </table>
+  <hr>
+  <h5>Which one should you use?</h5>
+  <p><strong>Use Fat JAR when:</strong></p>
+  <ul>
+    <li>You are building <strong>Microservices</strong> for Docker or Kubernetes.</li>
+    <li>You want a simple "Copy and Run" deployment strategy.</li>
+    <li>You are using the default Spring Boot Maven/Gradle plugins.</li>
+  </ul>
+  <p><strong>Use Thin JAR when:</strong></p>
+  <ul>
+    <li>You have a very slow network connection and only want to upload code changes.</li>
+    <li>You are deploying to a <strong>Serverless</strong> platform (like AWS Lambda) where you want to minimize the package size to reduce cold start times.</li>
+    <li>You use a tool like <strong>Spring Cloud Function</strong> with a "Thin Wrapper" to manage dependencies on the host.</li>
+  </ul>
+  <h5>Pro-Tip: The Hybrid Approach (Layered JARs)</h5>
+  <p>Modern Spring Boot (3.x/4.x) solves the "Fat JAR" inefficiency in Docker by using <strong>Layered JARs</strong>. This allows you to create a Fat JAR but extract it into layers in your Dockerfile. This keeps your dependencies in a cached Docker layer and only updates the "Thin" application layer when you change your code.</p>
+</div>
+          </ol>
+        </div>
+      </div>
+    </div> 
+     <!-- Q41 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyOne">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyOne">
+          How do you use Docker to containerize a Spring Boot application?
+        </button>
+      </h2>
+      <div id="collapseFortyOne" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            Containerizing a Spring Boot application with Docker allows you to package the application, its runtime (JRE), and its configuration into a single image. This ensures the app runs identically in development, testing, and production environments.
+           </p>
+           <hr>
+           <ol>
+            <li><strong>The Traditional Dockerfile Approach</strong></li>
+            <p>The most common method is creating a <code>Dockerfile</code> in the root of your project. For modern Spring Boot apps (3.x/4.x), using a multi-stage build is the best practice to keep the final image size small.</p>
+            <h5>Example Multi-Stage Dockerfile:</h5>
+            <script src="https://gist.github.com/pushkar-90/2e705bf3624a4dd7386ace40dce381c1.js"></script>
+            <br>
+            <li><strong> Using Cloud Native Buildpacks (No Dockerfile)</strong></li>
+            <p>Spring Boot has built-in support for <strong>Buildpacks</strong>, which allows you to create an optimized, production-ready Docker image without writing a <code>Dockerfile</code>.</p>
+            <ul>
+              <li><strong>Maven:</strong> <code>./mvnw spring-boot:build-image</code></li>
+              <li><strong>Gradle:</strong> <code>./gradlew bootBuildImage</code></li>
+            </ul>
+            <hr>
+            <li><strong>Optimized Layering</strong></li>
+            <p>To improve build times and reduce deployment bandwidth, you should "layer" your JAR. This separates dependencies (which rarely change) from your code (which changes often).</p>
+            <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Layer</th>
+        <th scope="col">Content</th>
+        <th scope="col">Frequency of Change</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Dependencies</th>
+        <td>External JARs (Spring, Hibernate).</td>
+        <td>Low</td>
+      </tr>
+      <tr>
+        <th scope="row">Spring Boot Loader</th>
+        <td>Internal loader classes.</td>
+        <td>Very Low</td>
+      </tr>
+      <tr>
+        <th scope="row">Snapshot Dependencies</th>
+        <td>Unstable internal dependencies.</td>
+        <td>Medium</td>
+      </tr>
+      <tr>
+        <th scope="row">Application</th>
+        <td>Your compiled <code>.class</code> files.</td>
+        <td>High</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<li><strong>Running the Container</strong></li>
+<p>Once built, you can run your application using the following command:</p>
+<script src="https://gist.github.com/pushkar-90/fe3c1534e4a752043f6573f317c8cde8.js"></script>
+<br>
+<h5>Best Practices</h5>
+<ul>
+  <li><strong>Use JRE, not JDK:</strong> The runtime (JRE) is much smaller and more secure for the final image.</li>
+  <li><strong>Don't run as root:</strong> Use the <code>USER</code> command in your Dockerfile to run the application as a non-privileged user.</li>
+  <li><strong>Environment Variables:</strong> Pass secrets and configuration (like DB URLs) via environment variables rather than hardcoding them in <code>application.properties</code>.</li>
+</ul>
+           </ol>
+        </div>
+      </div>
+    </div> 
+    <!-- Q42 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyTwo">
+          What are Buildpacks and how does bootBuildImage work?
+        </button>
+      </h2>
+      <div id="collapseFortyTwo" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            <strong>Cloud Native Buildpacks (CNB)</strong> are a modern standard for transforming application source code into OCI-compliant container images without the need for a <code>Dockerfile</code>. Spring Boot integrates this technology via the <strong>Paketo Buildpacks</strong> project, allowing you to build production-ready, highly optimized images directly from your build tool (Maven or Gradle).
+           </p>
+          <hr>
+          <h5>How <code>bootBuildImage</code> (Gradle) or <code>spring-boot:build-image</code> (Maven) Works</h5> 
+          <p>When you execute the build-image command, Spring Boot initiates a process that communicates with a Docker daemon to build an image using a "Builder."</p>
+          <br>
+          <h5>The process follows these steps:</h5>
+          <ol>
+            <li><strong>Detect:</strong> The builder examines your project to determine which buildpacks are needed (e.g., Java, Maven, or GraalVM).</li>
+            <li><strong>Build:</strong> The buildpack downloads the appropriate JRE and compiles your code.</li>
+            <li><strong>Layering:</strong> It automatically organizes the image into distinct layers (dependencies, loader, resources, and application).</li>
+            <li><strong>Export:</strong> It packages everything into a secure, minimal container image (usually based on a hardened Linux distribution like Ubuntu or Alpine).</li>
+          </ol>
+          <hr>
+          <h5>Comparison: Dockerfile vs. Buildpacks</h5>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Manual Dockerfile</th>
+        <th scope="col">Spring Boot Buildpacks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Effort</th>
+        <td>Requires writing and maintaining a script.</td>
+        <td>Zero-config; works out of the box.</td>
+      </tr>
+      <tr>
+        <th scope="row">Security</th>
+        <td>You are responsible for OS updates.</td>
+        <td>Automatically uses secure, updated base images.</td>
+      </tr>
+      <tr>
+        <th scope="row">Layering</th>
+        <td>Must be manually optimized for cache.</td>
+        <td>Automatically optimized for Docker caching.</td>
+      </tr>
+      <tr>
+        <th scope="row">JRE Management</th>
+        <td>Manual versioning in <code>FROM</code> clause.</td>
+        <td>Detects the required Java version automatically.</td>
+      </tr>
+      <tr>
+        <th scope="row">BOM Support</th>
+        <td>None.</td>
+        <td>Generates a <strong>Software Bill of Materials (SBOM)</strong>.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h5>Key Benefits of Buildpacks</h5>
+<ul>
+  <li><strong>Security (SBOM):</strong> Buildpacks generate a list of every library and OS package included in the image. This is critical for vulnerability scanning (e.g., finding instances of Log4j).</li>
+  <li><strong>Automatic OS Patching:</strong> Because the layers are standardized, tools can "rebase" your image to update the underlying Operating System without rebuilding the entire application.</li>
+  <li><strong>Best Practices by Default:</strong> It automatically handles memory settings for the JVM inside a container (calculating heap size based on container limits), which is a common source of "OOM Kill" errors in manual Dockerfiles.</li>
+</ul>
+<br>
+<h5>Usage Example</h5>
+<p>If you have Docker running locally, you can create your image with one command:</p>
+<h5>Maven:</h5>
+<script src="https://gist.github.com/pushkar-90/f922043bd86bb2f70b8ac09574965ad5.js"></script>
+<h5>Gradle:</h5>
+<script src="https://gist.github.com/pushkar-90/8b23f7fe2364f77dbdb93d94b23a8189.js"></script>
+        </div>
+      </div>
+    </div> 
+    <!-- Q43 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyThree">
+          How do you handle Database Migrations using Flyway or Liquibase?
+        </button>
+      </h2>
+      <div id="collapseFortyThree" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            In a Spring Boot environment, <strong>Database Migration</strong> tools like <strong>Flyway</strong> and <strong>Liquibase</strong> allow you to manage schema changes (adding tables, altering columns) in a version-controlled, automated way. Instead of running SQL scripts manually, the application applies them automatically during startup.
+           </p>
+          <hr>
+          <ol>
+            <li><strong>Flyway: Simplicity and SQL-First</strong></li>
+            <p>Flyway uses a "migration-by-convention" approach. It tracks which scripts have been executed using a metadata table (<code>schema_version,</code>).</p>
+            <ul>
+              <li><strong>Mechanism:</strong> You write plain SQL files.</li>
+              <li><strong>Naming Convention:</strong> Files must follow a pattern like <code>V1__Initial_Setup.sql</code>, <code>V2__Add_Users_Table.sql</code>.</li>
+              <li><strong>Location:</strong> Scripts are placed in <code>src/main/resources/db/migration</code>.</li>
+            </ul>
+            <h5>Example SQL (<code>V1__Create_Tables.sql</code>):</h5>
+            <script src="https://gist.github.com/pushkar-90/1aa45c5f0a24b31a8accce5379175f5c.js"></script>
+            <hr>
+            <li><strong>Liquibase: Flexibility and Abstraction</strong></li>
+            <p>Liquibase is more complex but offers powerful features like database-agnostic changes and rollbacks.</p>
+            <ul>
+              <li><strong>Mechanism:</strong> Changes are defined in a Changelog (XML, YAML, JSON, or SQL).</li>
+              <li><strong>Database Agnostic:</strong> If you define a change in YAML, Liquibase generates the correct SQL for PostgreSQL, MySQL, or Oracle automatically.</li>
+              <li><strong>Control:</strong> Offers "Contexts" and "Labels" to run specific scripts only in certain environments (e.g., test vs. prod).</li>
+            </ul>
+            <h5>Example YAML ChangeSet:</h5>
+            <script src="https://gist.github.com/pushkar-90/dde5d2777fb15ac97746edeee51910ce.js"></script>
+            <hr>
+            <h5>Key Comparison</h5>
+            <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Flyway</th>
+        <th scope="col">Liquibase</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Primary Format</th>
+        <td>Plain SQL.</td>
+        <td>XML, YAML, JSON, or SQL.</td>
+      </tr>
+      <tr>
+        <th scope="row">Learning Curve</th>
+        <td>Low (if you know SQL).</td>
+        <td>Moderate to High.</td>
+      </tr>
+      <tr>
+        <th scope="row">Rollbacks</th>
+        <td>Only in Pro/Enterprise version.</td>
+        <td>Built-in support.</td>
+      </tr>
+      <tr>
+        <th scope="row">Best For</th>
+        <td>Teams who prefer pure SQL control.</td>
+        <td>Complex enterprise apps with multiple DB types.</td>
+      </tr>
+      <tr>
+        <th scope="row">Spring Integration</th>
+        <td><code>spring-boot-starter-flyway</code></td>
+        <td><code>spring-boot-starter-liquibase</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+          </ol>
+          <h5>How Spring Boot Executes Migrations</h5>
+          <ol>
+            <li><strong>Dependency:</strong> Add the starter to your <code>pom.xml</code> or <code>build.gradle</code>.</li>
+            <li><strong>Auto-Configuration:</strong> Spring Boot detects the library on the classpath.</li>
+            <li><strong>Execution:</strong> On startup, before the Hibernate <code>SessionFactory</code> or JPA <code>EntityManager</code> is created, the migration tool scans the migration folder.</li>
+            <li><strong>Validation:</strong> It compares the checksums of existing scripts to ensure no history has been tampered with.</li>
+            <li><strong>Update:</strong> It executes any new scripts and updates the tracking table.</li>
+          </ol>
+          <p><strong>Important Tip:</strong> In production, always set <code>spring.jpa.hibernate.ddl-auto=validate</code> (or <code>none</code>) to ensure Hibernate doesn't interfere with your migration tool.</p>
+        </div>
+      </div>
+    </div> 
+    <!-- Q44 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyFour">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyFour">
+          What is Graceful Shutdown in Spring Boot?
+        </button>
+      </h2>
+      <div id="collapseFortyFour" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            <strong>Graceful Shutdown</strong> is a feature that ensures an application closes down cleanly without abruptly cutting off active requests. When a shutdown signal is received (like a <code>SIGTERM</code> in a Kubernetes cluster), the application stops accepting new traffic but allows currently processing requests a "grace period" to finish.
+           </p>
+          <p>Without graceful shutdown, a process might terminate while a user is mid-purchase or mid-file upload, leading to data inconsistency or a poor user experience.</p>
+          <hr>
+          <h5>How it Works in Spring Boot</h5>
+          <p>When enabled, the shutdown process follows a specific sequence:</p>
+          <ol>
+            <li><strong>Transition to "Shutting Down":</strong> The web server (Tomcat, Jetty, etc.) stops accepting new incoming HTTP requests.</li>
+            <li><strong>Grace Period:</strong> The server waits for active requests to complete.</li>
+            <li><strong>Timeout:</strong> If requests don't finish within a pre-configured time limit, the server kills them and the application shuts down.</li>
+          </ol>
+          <hr>
+          <h5>Configuration</h5>
+          <p>Graceful shutdown is supported on all four major embedded web servers (Tomcat, Jetty, Undertow, and Netty). To enable it, you must configure two properties in your <code>application.properties</code> or a<code>pplication.yml</code>:</p>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Property</th>
+        <th scope="col">Value</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><code>server.shutdown</code></th>
+        <td><code>graceful</code></td>
+        <td>Enables the graceful shutdown mode (default is <code>immediate</code>).</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>spring.lifecycle.timeout-per-shutdown-phase</code></th>
+        <td>e.g., <code>30s</code></td>
+        <td>The maximum time the app waits for active tasks to finish.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<h5>Example <code>application.yml</code>:</h5>
+<script src="https://gist.github.com/pushkar-90/e515afd0e0c9bbc12aa5fab20c50aa89.js"></script>
+<hr>
+<h5>Graceful Shutdown vs. Immediate Shutdown</h5>
+<div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Immediate (Default)</th>
+        <th scope="col">Graceful</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">New Requests</th>
+        <td>Rejected immediately.</td>
+        <td>Rejected immediately.</td>
+      </tr>
+      <tr>
+        <th scope="row">Active Requests</th>
+        <td>Terminated instantly (HTTP 500 or connection reset).</td>
+        <td>Allowed to complete.</td>
+      </tr>
+      <tr>
+        <th scope="row">Data Integrity</th>
+        <td>High risk of partial writes.</td>
+        <td>Low risk; transactions finish.</td>
+      </tr>
+      <tr>
+        <th scope="row">Shutdown Speed</th>
+        <td>Very Fast.</td>
+        <td>Slower (up to the timeout limit).</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h5>Use Case: Kubernetes & Cloud</h5>
+<p>In modern cloud environments, graceful shutdown is essential. When Kubernetes scales down a pod or performs a rolling update:</p>
+<ol>
+  <li>It sends a <strong>SIGTERM</strong> to the container.</li>
+  <li>The Load Balancer stops routing traffic to that pod.</li>
+  <li>Spring Boot’s Graceful Shutdown ensures that the "last" users routed to that pod aren't disconnected while the new version of the app is spinning up.</li>
+</ol>
+        </div>
+      </div>
+    </div> 
+    <!-- Q45 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyFive">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyFive">
+          How do you use DevTools for hot-reloading during development?
+        </button>
+      </h2>
+      <div id="collapseFortyFive" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            <strong>Spring Boot DevTools</strong> is a module designed specifically to improve the developer experience by reducing the time spent waiting for the application to restart after code changes. It provides <strong>Hot Reloading</strong> through a combination of automatic restarts and "LiveReload" functionality.
+           </p>
+          <hr>
+          <ol>
+            <li><strong>Key Features of DevTools</strong></li>
+            <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Automatic Restart</th>
+        <td>Restarts the application context whenever files on the classpath change.</td>
+      </tr>
+      <tr>
+        <th scope="row">LiveReload</th>
+        <td>Automatically refreshes the browser when resources (HTML, CSS, JS) are updated.</td>
+      </tr>
+      <tr>
+        <th scope="row">Property Defaults</th>
+        <td>Disables caching (e.g., Thymeleaf templates) so changes are visible instantly.</td>
+      </tr>
+      <tr>
+        <th scope="row">Remote Update</th>
+        <td>Allows pushing code changes to a remote application (e.g., running in a cloud dev environment).</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<li><strong>How Automatic Restart Works</strong></li>
+<p>DevTools uses a <strong>two-classloader approach</strong> to make restarts faster than a standard cold start:</p>
+<ul>
+  <li><strong>Base Classloader:</strong> Loads third-party JARs (which don't change often).</li>
+  <li><strong>Restart Classloader:</strong> Loads your application code. When a change is detected, only the <strong>Restart Classloader</strong> is discarded and recreated, making the "restart" significantly quicker.</li>
+</ul>
+<hr>
+<li><strong>Enabling DevTools</strong></li>
+<p>To use it, simply add the dependency to your project. It is automatically disabled when the application is packaged as a "Fat JAR" for production.</p>
+<h5>Maven:</h5>
+<script src="https://gist.github.com/pushkar-90/6402be29f687a71bb4d5395532b00c18.js"></script>
+<h5>Gradle:</h5>
+<script src="https://gist.github.com/pushkar-90/e5738471c3f51c4e00ab1778455c2619.js"></script>
+<hr>
+<li><strong>Triggering the Reload</strong></li>
+<p>Depending on your IDE, the trigger for the reload varies:</p>
+<ul>
+  <li><strong>IntelliJ IDEA:</strong> You must trigger a "Build" (<code>Ctrl+F9</code> or <code>Cmd+F9</code>). You can also enable "Build project automatically" in settings.</li>
+  <li><strong>Eclipse:</strong> Saving a file (<code>Ctrl+S</code>) triggers the build and restart by default.</li>
+  <li><strong>VS Code:</strong> Saving the file triggers the reload if "Auto Build" is enabled in the Java extension.</li>
+</ul>
+<hr>
+<li><strong>LiveReload (Browser Integration)</strong></li>
+<p>DevTools includes an embedded <strong>LiveReload server</strong>. To see your UI changes reflected without hitting the refresh button:</p>
+          </ol>
+          <ol>
+            <li>Install the <strong>LiveReload browser extension</strong> (Chrome/Firefox).</li>
+            <li>Click the extension icon to connect to your running Spring Boot app.</li>
+            <li>Modify an HTML or CSS file; the browser will refresh the moment you save/build.</li>
+          </ol>
+          <hr>
+          <h5>Comparison: DevTools vs. JRebel</h5>
+          <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Metric</th>
+        <th scope="col">Spring Boot DevTools</th>
+        <th scope="col">JRebel (Commercial)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Cost</th>
+        <td>Free (Open Source).</td>
+        <td>Paid Subscription.</td>
+      </tr>
+      <tr>
+        <th scope="row">Mechanism</th>
+        <td>Context Restart (fast).</td>
+        <td>Bytecode manipulation (instant).</td>
+      </tr>
+      <tr>
+        <th scope="row">State Retention</th>
+        <td>Loses in-memory state (sessions, etc).</td>
+        <td>Maintains in-memory state.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q46 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortySix">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortySix">
+          What is the @SpringBootTest annotation used for?
+        </button>
+      </h2>
+      <div id="collapseFortySix" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            The <code>@SpringBootTest</code> annotation is the primary annotation used for <strong>Integration Testing</strong> in Spring Boot. Unlike a unit test (which might only test a single class in isolation), <code>@SpringBootTest</code> tells Spring to bootstrap the <strong>entire Application Context</strong> (or a significant portion of it) for your test.
+           </p>
+         <hr>
+         <h5>Key Functions</h5>
+         <ul>
+          <li><strong>Context Loading:</strong> It creates the <code>ApplicationContext</code> that will be used in your test, ensuring all beans are wired together just as they would be in a running application.</li>
+          <li><strong>Search for Configuration:</strong> It starts from the package of the test and searches upward until it finds a class annotated with <code>@SpringBootConfiguration</code> (usually your <code>@SpringBootApplication</code> class).</li>
+          <li><strong>Support for Web Environments:</strong> It can start a real or mock web server to test your API endpoints.</li>
+         </ul>
+         <hr>
+         <h5>Web Environment Modes</h5>
+         <p>You can configure how the test environment is set up using the <code>webEnvironment</code> attribute:</p>
+         <div class="table-responsive">
+  <table class="table table-striped table-hover">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Mode</th>
+        <th scope="col">Description</th>
+        <th scope="col">Use Case</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><code>MOCK</code> (Default)</th>
+        <td>Loads a web <code>ApplicationContext</code> and provides a mock web environment.</td>
+        <td>Testing controllers with <code>MockMvc</code>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>RANDOM_PORT</code></th>
+        <td>Loads a real <code>EmbeddedWebApplicationContext</code> and starts a real server on a random port.</td>
+        <td>End-to-end testing with <code>RestTemplate</code> or <code>WebTestClient</code>.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>DEFINED_PORT</code></th>
+        <td>Starts a real server on your configured port (usually 8080).</td>
+        <td>Manual testing or specific port requirements.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>NONE</code></th>
+        <td>Loads the <code>ApplicationContext</code> but does not provide any web environment.</td>
+        <td>Testing non-web components like services or repositories.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h5>Comparison: @SpringBootTest vs. @WebMvcTest</h5>
+<div class="container mt-4">
+  <div class="table-responsive">
+    <table class="table table-hover table-striped border">
+      <thead class="table-dark">
+        <tr>
+          <th scope="col">Feature</th>
+          <th scope="col">@SpringBootTest</th>
+          <th scope="col">@WebMvcTest</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Scope</th>
+          <td>Full Application Context.</td>
+          <td>Only Web Layer (Controllers).</td>
+        </tr>
+        <tr>
+          <th scope="row">Performance</th>
+          <td>Slower (starts everything).</td>
+          <td>Faster (loads only what's needed).</td>
+        </tr>
+        <tr>
+          <th scope="row">Dependency Injection</th>
+          <td>All real beans are available.</td>
+          <td>Requires <code>@MockBean</code> for services/repos.</td>
+        </tr>
+        <tr>
+          <th scope="row">Test Type</th>
+          <td>Integration/End-to-End.</td>
+          <td>Sliced/Unit testing for Web layer.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<hr>
+<h5>Example Usage</h5>
+<p>In this example, we start a real server on a random port and use <code>WebTestClient</code> to perform a real HTTP request.</p>
+<script src="https://gist.github.com/pushkar-90/0b404105d42cf73ec1b41820b696941e.js"></script>
+<br>
+<h5>Commonly Used Helper Annotations</h5>
+<ul>
+  <li><code>@MockBean</code>: Used to add a mock to the ApplicationContext, replacing any existing bean of the same type.</li>
+  <li><code>@TestPropertySource</code>: Used to override specific properties just for the test.</li>
+  <li><code>@ActiveProfiles</code>: Used to run the test using a specific profile (e.g., <code>test</code>).</li>
+</ul>
+        </div>
+      </div>
+    </div> 
+    <!-- Q47 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortySeven">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortySeven">
+           How do you use @MockBean for unit testing?
+        </button>
+      </h2>
+      <div id="collapseFortySeven" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           The <code>@MockBean</code> annotation is a specialized Spring Boot testing tool used to add <strong>Mockito mocks</strong> to the Spring <code>ApplicationContext</code>. It is primarily used when you want to perform an <strong>Integration Test</strong> or a <strong>Slice Test</strong> (like <code>@WebMvcTest</code>) but need to simulate the behavior of a specific dependency rather than using the real one.
+           </p>
+           <p>When you use <code>@MockBean</code>, Spring replaces any existing bean of the same type in the context with a Mockito mock.</p>
+         <hr>
+         <h5>How @MockBean Works</h5>
+         <ol>
+          <li><strong>Bean Replacement:</strong> If a bean of that type already exists in the context, Spring "swaps" it with the mock.</li>
+          <li><strong>Context Integration:</strong> Unlike a standard Mockito <code>@Mock</code> (which is just a local object), a <code>@MockBean</code> is a "first-class citizen" of the Spring Context. Other beans (like your Controller) will have this mock injected into them automatically.</li>
+          <li><strong>Reset Behavior:</strong> Spring automatically resets the mock after each test method to ensure test isolation.</li>
+         </ol>
+         <hr>
+         <h5>Core Differences: @Mock vs. @MockBean</h5>
+         <div class="container mt-4">
+  <div class="table-responsive">
+    <table class="table table-hover table-striped border">
+      <thead class="table-dark">
+        <tr>
+          <th scope="col">Feature</th>
+          <th scope="col"><code>@Mock</code> (Mockito)</th>
+          <th scope="col"><code>@MockBean</code> (Spring Boot)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Library</th>
+          <td>Pure Mockito.</td>
+          <td>Spring Boot Test.</td>
+        </tr>
+        <tr>
+          <th scope="row">Context</th>
+          <td>Independent of Spring.</td>
+          <td>Part of the Spring <code>ApplicationContext</code>.</td>
+        </tr>
+        <tr>
+          <th scope="row">Injection</th>
+          <td>Manual or via <code>@InjectMocks</code>.</td>
+          <td>Handled by Spring's <code>@Autowired</code> logic.</td>
+        </tr>
+        <tr>
+          <th scope="row">Use Case</th>
+          <td>Fast Unit Tests (no Spring context).</td>
+          <td>Integration or Sliced Tests.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<hr>
+<h5>Example Usage: Testing a Controller</h5>
+<p>In this scenario, we use <code>@WebMvcTest</code> to test only the web layer. Since the <code>UserService</code> is not loaded by this slice, we must provide a <code>@MockBean</code> for it.</p>
+<script src="https://gist.github.com/pushkar-90/2d5025c90c085159f6bb709b9dc93dac.js"></script>
+<hr>
+<h5>When to Use @MockBean</h5>
+<ul>
+  <li><strong>External Services:</strong> When your service calls an external API (like a Payment Gateway) that you don't want to hit during tests.</li>
+  <li><strong>Database Isolation:</strong> When you want to test your Service layer logic without actually hitting a real or H2 database.</li>
+  <li><strong>Complex Dependencies:</strong> When the real bean requires a heavy setup (like a Kafka producer or a Mail server) that isn't necessary for the current test.</li>
+</ul>
+<hr>
+<h5>Common Pitfalls</h5>
+<ul>
+<li><strong>Context Caching:</strong> Using <code>@MockBean</code> on different classes can lead to "Context Dirtying." Spring might have to restart the <code>ApplicationContext</code> frequently, which can slow down your test suite.</li>
+<li><strong>Verification:</strong> Remember to use Mockito's verify(service).method() to ensure the mock was actually called as expected.</li>
+</ul>
+        </div>
+      </div>
+    </div> 
+    <!-- Q48 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyEight">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyEight">
+           What is Testcontainers and how does it help in integration testing?
+        </button>
+      </h2>
+      <div id="collapseFortyEight" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+           <strong>Testcontainers</strong> is an open-source Java library that allows you to spin up <strong>real instances</strong> of databases, message brokers, or any service that can run in a Docker container during your integration tests.
+           </p>
+           <p>Instead of relying on "in-memory" substitutes like H2 (which might behave differently than your production database), Testcontainers ensures your tests run against the exact same technology stack used in production.</p>
+           <hr>
+           <h5>Why Use Testcontainers?</h5>
+           <p>Historically, developers used H2 for testing and PostgreSQL for production. This led to "it works on my machine" bugs where H2 supported a feature or syntax that PostgreSQL did not (or vice versa).</p>
+           <div class="table-responsive">
+  <table class="table table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">In-Memory DB (H2)</th>
+        <th scope="col">Testcontainers (Real DB)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Fidelity</th>
+        <td>Low. Simulates behavior.</td>
+        <td><strong>High.</strong> It is the real service.</td>
+      </tr>
+      <tr>
+        <th scope="row">Setup</th>
+        <td>Easy (embedded).</td>
+        <td>Requires Docker on the machine.</td>
+      </tr>
+      <tr>
+        <th scope="row">Speed</th>
+        <td>Extremely Fast.</td>
+        <td>Moderate (container startup time).</td>
+      </tr>
+      <tr>
+        <th scope="row">Reliability</th>
+        <td>May miss DB-specific bugs.</td>
+        <td><strong>Catches DB-specific bugs</strong> (e.g., JSONB, Triggers).</td>
+      </tr>
+      <tr>
+        <th scope="row">Isolation</th>
+        <td>Shared state is common.</td>
+        <td><strong>Fresh container</strong> per test class/method.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h5>How it Works with Spring Boot</h5>
+<ol>
+  <li><strong>Startup:</strong> When the test starts, Testcontainers talks to your Docker daemon and pulls the required image (e.g., <code>postgres:16</code>).</li>
+  <li><strong>Configuration:</strong> It starts the container on a random available port to avoid conflicts.</li>
+  <li><strong>Dynamic Mapping:</strong> It injects the random port and connection details into Spring’s <code>Environment</code> properties.</li>
+  <li><strong>Cleanup:</strong> Once the tests are finished, it automatically stops and deletes the container.</li>
+</ol>
+<br>
+<h5>Implementation (Spring Boot 3.1+)</h5>
+<p>Spring Boot 3.1 introduced the <strong>Service Connection</strong> API, which drastically simplifies the setup by removing the need for manual property mapping.</p>
+<script src="https://gist.github.com/pushkar-90/05a8518362d9563e6fe73c6acd7c7c6b.js"></script>
+<hr>
+<h5>Commonly Used Containers</h5>
+<ul>
+  <li><strong>Databases:</strong> PostgreSQL, MySQL, Oracle, MongoDB, Redis.</li>
+  <li><strong>Messaging:</strong> Kafka, RabbitMQ, Pulsar.</li>
+  <li><strong>Browsers:</strong> Selenium/WebDriver (for UI testing).</li>
+  <li><strong>LocalStack:</strong> For mocking AWS services (S3, SQS, DynamoDB).</li>
+</ul>
+<hr>
+<h5>Best Practice: Singleton Containers</h5>
+<p>Starting a new container for every test class can be slow. A common pattern is to define a "Base Test Class" that starts the containers once and reuses them across the entire test suite, significantly reducing total test time.</p>
+        </div>
+      </div>
+    </div> 
+     <!-- Q49 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFortyNine">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFortyNine">
+           How do you test a REST controller using MockMvc?
+        </button>
+      </h2>
+      <div id="collapseFortyNine" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            <code>MockMvc</code> is the main entry point for server-side Spring MVC testing. It allows you to test your REST controllers without starting a full HTTP server. Instead, it "mocks" the entire Spring MVC infrastructure, sending requests directly to the <code>DispatcherServlet</code> and verifying the responses.
+           </p>
+           <p>This provides a high level of confidence in your web layer while maintaining the speed of a near-unit test.</p>
+           <hr>
+           <ol>
+            <li><strong>Key Capabilities</strong></li>
+            <ul>
+              <li><strong>Perform Requests:</strong> Simulate any HTTP method (<code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>DELETE</code>, etc.).</li>
+              <li><strong>Set Headers/Body:</strong> Send JSON payloads, set Content-Types, and handle cookies or session data.</li>
+              <li><strong>Expectations:</strong> Verify status codes, headers, and response bodies using <code>jsonPath</code>.</li>
+            </ul>
+            <hr>
+            <li><strong>Setup Styles</strong></li>
+            <p>There are two primary ways to set up <code>MockMvc</code>:</p>
+            <div class="table-responsive">
+  <table class="table table-hover table-striped border">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Method</th>
+        <th scope="col">Annotation</th>
+        <th scope="col">Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Full Context</th>
+        <td><code>@SpringBootTest</code> + <code>@AutoConfigureMockMvc</code></td>
+        <td>Loads the entire application context. Useful for deep integration tests.</td>
+      </tr>
+      <tr>
+        <th scope="row">Web Slice</th>
+        <td><code>@WebMvcTest(YourController.class)</code></td>
+        <td>Only loads the web layer (Controller, Advice, Filters). Faster and more focused.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<li><strong>Example Implementation</strong></li>
+<p>The following example shows how to test a <code>POST</code> request that returns a JSON object.</p>
+<script src="https://gist.github.com/pushkar-90/92e79d637855b191f47725f9c14c1ebb.js"></script>
+<hr>
+<li><strong>Understanding JsonPath</strong></li>
+<p><code>jsonPath</code> is a powerful syntax used to inspect the returned JSON structure.</p>
+<ul>
+  <li><code>$.name</code>: Accesses the "name" field at the root.</li>
+  <li><code>$.items[0].id</code>: Accesses the "id" of the first element in an array.</li>
+  <li><code>$.[*].name</code>: Returns an array of all "name" fields in the response.</li>
+</ul>
+<hr>
+         </ol>
+         <h5>Comparison: MockMvc vs. WebTestClient</h5>
+         <div class="table-responsive">
+  <table class="table table-hover table-striped border">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">MockMvc</th>
+        <th scope="col">WebTestClient</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Server</th>
+        <td>No server started (Mocked).</td>
+        <td>Can be mocked or run against real server.</td>
+      </tr>
+      <tr>
+        <th scope="row">Paradigm</th>
+        <td>Blocking/Servlet-based.</td>
+        <td>Reactive/Non-blocking (WebFlux).</td>
+      </tr>
+      <tr>
+        <th scope="row">Context</th>
+        <td>Standard Spring MVC.</td>
+        <td>Preferred for Spring Boot 3+ and WebFlux.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+        </div>
+      </div>
+    </div> 
+    <!-- Q50 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingFifty">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFifty">
+           What is the "Fat Jar" vs. "Exploded Directory" deployment strategy?
+        </button>
+      </h2>
+      <div id="collapseFifty" class="accordion-collapse collapse" data-bs-parent="#djangoAccordion">
+        <div class="accordion-body">
+          <h5>Overview</h5>
+           <p>
+            When moving a Spring Boot application to a production environment, you typically choose between running the application as a single compressed file (<strong>Fat JAR</strong>) or unpacking that file into its constituent parts (<strong>Exploded Directory</strong>).
+           </p>
+           <p>While the Fat JAR is the "standard" Spring Boot approach, the Exploded Directory strategy has become increasingly popular in the age of Docker and Kubernetes due to its efficiency.</p>
+           <hr>
+           <ol>
+            <li><strong> Fat JAR Deployment</strong></li>
+            <p>As discussed in previous questions, the<strong>Fat JAR</strong> bundles your code, dependencies, and the embedded server into one <code>.jar</code> file.</p>
+            <ul>
+              <li><strong>Execution:</strong> <code>java -jar app.jar</code></li>
+              <li><strong>Pros:</strong> Extremely simple to move; a single file represents a single version of the truth.</li>
+              <li><strong>Cons:</strong> Less efficient for Docker caching because changing one line of code requires re-uploading the entire (often 100MB+) file.</li>
+            </ul>
+            <li><strong>Exploded Directory Deployment</strong></li>
+            <p>In an <strong>Exploded Directory</strong> strategy, the JAR file is unzipped before the application is started. The JVM is then pointed to the specific folders containing the classes and libraries.</p>
+            <ul>
+              <li><strong>Execution:</strong> <code>java org.springframework.boot.loader.JarLauncher</code> (after unzipping).</li>
+              <li><strong>Pros:</strong> Optimized for container layering. Since dependencies are separated from application code, Docker only needs to rebuild the "code layer" (usually < 1MB).</li>
+              <li><strong>Cons:</strong> More complex manual management if not using a container orchestrator.</li>
+            </ul>
+            <hr>
+            <h5>Comparison Table</h5>
+            <div class="table-responsive">
+  <table class="table table-hover table-striped border">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Feature</th>
+        <th scope="col">Fat JAR</th>
+        <th scope="col">Exploded Directory</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Packaging</th>
+        <td>Single <code>.jar</code> file.</td>
+        <td>Folder structure (<code>BOOT-INF/lib</code>, <code>BOOT-INF/classes</code>).</td>
+      </tr>
+      <tr>
+        <th scope="row">Startup Speed</th>
+        <td>Slightly slower (must index nested JARs).</td>
+        <td><strong>Faster</strong> (direct filesystem access).</td>
+      </tr>
+      <tr>
+        <th scope="row">Docker Caching</th>
+        <td>Poor (One big layer).</td>
+        <td><strong>Excellent</strong> (Layered by change frequency).</td>
+      </tr>
+      <tr>
+        <th scope="row">Portability</th>
+        <td>High (standalone).</td>
+        <td>Medium (requires a specific folder structure).</td>
+      </tr>
+      <tr>
+        <th scope="row">Production Use</th>
+        <td>Standard/Legacy Cloud.</td>
+        <td><strong>Modern Kubernetes/Container</strong> best practice.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<hr>
+<h5>Which should you choose?</h5>
+<ul>
+  <li><strong>Choose Fat JAR</strong> if you are deploying to a traditional Virtual Machine (VM), a simple VPS, or using a "Platform as a Service" (PaaS) like Heroku where you simply upload a build artifact.</li>
+  <li><strong>Choose Exploded Directory</strong> if you are building <strong>Docker images</strong>. By unzipping the JAR in your Dockerfile, you ensure that your <code>node_modules</code> equivalent (the Maven dependencies) stay in a cached layer, making your CI/CD pipelines significantly faster.</li>
+</ul>
+<hr>
+<h5>How to "Explode" a JAR in a Dockerfile</h5>
+<script src="https://gist.github.com/pushkar-90/a4d5bf37a6098523b12ef9bfc131f39c.js"></script>
+           </ol>
+        </div>
+      </div>
+    </div> 
+
+
+  </div>
+</div>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
